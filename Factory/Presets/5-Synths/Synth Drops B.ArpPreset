@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Tree>
+  <Info name="Synth Drops B" author="Factory" product="Eternal Arps"
+        version="1.0.0" company="Pitch Innovations" factory="1" description=""/>
+  <InnerPresets>
+    <InnerPreset id="75537135" groupId="2" loopLength="4" notesCount="7" fOffset="0.254"
+                 evenOffset="0.117" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="74626553" groupId="2" loopLength="4" notesCount="7" fOffset="0.245"
+                 evenOffset="0.036" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="95705460" groupId="2" loopLength="4" notesCount="7" fOffset="0.258"
+                 evenOffset="0.726" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="31485011" groupId="2" loopLength="4" notesCount="7" fOffset="0.258"
+                 evenOffset="0.625" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+  </InnerPresets>
+  <SoundPreset0 isInitPreset="0">
+    <Info name="SynthPluck" author="User" product="Eternal Arps" version="1.0.0"
+          company="Pitch Innovations" factory="0" description="" dirty="0"
+          lastSelectedFile="."/>
+    <hostManager>
+      <forwardingProcessor savedPluginWindowPosX="-1" savedPluginWindowPosY="200" hostedPluginWindowLastOpenState="1"
+                           identifierString="--0" pluginFileOrIdentifier="" hostType="2"/>
+    </hostManager>
+  </SoundPreset0>
+  <sampler1 attack="0.009999999776482582" decay="0.0" sustain="1.0" release="0.009999999776482582"
+            volume="0.0" transpose="0" preset="14 - SynthPluck" usingCustomADSRPG="0"/>
+</Tree>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Tree velCurve="2" velLimitUp="120" velLimitLow="90" soundOctaveTranspose1="0"
+      soundOctaveTranspose2="0">
+  <Info name="03 - HarpNHarp" author="Factory" product="Eternal Arps"
+        version="1.0.0" company="Pitch Innovations" factory="1" description=""/>
+  <SoundPreset0 isInitPreset="0">
+    <Info name="ConcertHarp" author="Factory" product="Eternal Arps" version="1.0.0"
+          company="Pitch Innovations" factory="1" description="" dirty="0"
+          lastSelectedFile=""/>
+    <hostManager>
+      <forwardingProcessor savedPluginWindowPosX="-1" savedPluginWindowPosY="200" hostedPluginWindowLastOpenState="1"
+                           identifierString="--0" pluginFileOrIdentifier="" hostType="2"/>
+    </hostManager>
+  </SoundPreset0>
+  <SoundPreset1 isInitPreset="0">
+    <Info name="ConcertHarp" author="Factory" product="Eternal Arps" version="1.0.0"
+          company="Pitch Innovations" factory="1" description="" dirty="0"
+          lastSelectedFile="."/>
+    <hostManager>
+      <forwardingProcessor savedPluginWindowPosX="-1" savedPluginWindowPosY="200" hostedPluginWindowLastOpenState="1"
+                           identifierString="--0" pluginFileOrIdentifier="" hostType="2"/>
+    </hostManager>
+  </SoundPreset1>
+  <sampler1 attack="0.009999999776482582" decay="0.003199999919161201" sustain="0.8199999928474426"
+            release="1.080000042915344" volume="0.0" transpose="0" preset="01 - ConcertHarp"
+            usingCustomADSRPG="0"/>
+  <sampler2 attack="0.009999999776482582" decay="0.003199999919161201" sustain="1.0"
+            release="2.0" volume="0.0" transpose="0" preset="01 - ConcertHarp"
+            usingCustomADSRPG="0"/>
+  <volumeIndB>
+    <vol value="0.0"/>
+    <vol value="0.0"/>
+  </volumeIndB>
+  <panVec>
+    <pan value="0.0"/>
+    <pan value="0.0"/>
+  </panVec>
+  <muteSound>
+    <mute value="0"/>
+    <mute value="0"/>
+  </muteSound>
+  <reverbToggle>
+    <rev value="1"/>
+    <rev value="1"/>
+  </reverbToggle>
+  <reverbSend>
+    <revSend value="-16.0"/>
+    <revSend value="-16.0"/>
+  </reverbSend>
+</Tree>

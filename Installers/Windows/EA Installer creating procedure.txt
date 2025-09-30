@@ -1,0 +1,42 @@
+safenet token password: 
+rvy6462ED4F]u2fv
+
+==============================
+       SESHA's DEVICE
+==============================
+
+STEP 1 : BUILD ALL TARGETS
+
+STEP 2 : AAX WRAPPING - 2 TARGETS :: Instrument version & MFX version(parallelly code signed also)
+
+Instrument Target
+-------------------
+"C:\Program Files (x86)\PACEAntiPiracy\Eden\Fusion\Versions\5\wraptool.exe" sign --verbose --account pi-sesha --password Pitch-Inn@22 --in "D:\~Dev\Arp\Builds\VisualStudio2022\x64\Release\AAX\Eternal Arps.aaxplugin" --out "D:\~Dev\Arp\Builds\VisualStudio2022\x64\Release\AAX\Eternal Arps.aaxplugin" --wcguid 337210A0-9D07-11EF-B3A5-005056920FF7 --signid "7d9e5bc7959592c7d6ea1cf56f5d826dca0af5cb" --autoinstall off
+
+MFX Target
+------------
+"C:\Program Files (x86)\PACEAntiPiracy\Eden\Fusion\Versions\5\wraptool.exe" sign --verbose --account pi-sesha --password Pitch-Inn@22 --in "D:\~Dev\Arp\MFX\Builds\VisualStudio2022_AAX_ONLY\x64\Release\AAX\Eternal Arps MFX.aaxplugin" --out "D:\~Dev\Arp\MFX\Builds\VisualStudio2022_AAX_ONLY\x64\Release\AAX\Eternal Arps MFX.aaxplugin" --wcguid 46C014E0-9D07-11EF-A8BD-005056928F3B --signid "7d9e5bc7959592c7d6ea1cf56f5d826dca0af5cb" --autoinstall off
+
+STEP 3 : CREATE INSTALLER (note bump version in iss file)
+
+STEP 4 : CODE SIGN INSTALLER
+"C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe" sign /tr http://timestamp.sectigo.com /td sha256 /fd sha256 /a "D:\~Dev\Arp\Installers\Windows\Output\Eternal Arps Setup.exe"
+
+
+
+==============================
+       SUGAN's DEVICE
+==============================
+
+1 :: WRAPTOOL AAX
+
+Instrument Target
+-------------------
+"wraptool.exe" sign --verbose --account pi-sesha --password Pitch-Inn@22 --in "Rhythm Box.aaxplugin" --out "Rhythm Box.aaxplugin" --wcguid D1C332D0-42B1-11EF-A0AD-005056920FF7 --signid "7d9e5bc7959592c7d6ea1cf56f5d826dca0af5cb" --autoinstall off
+
+MFX Target
+------------
+"wraptool.exe" sign --verbose --account pi-sesha --password Pitch-Inn@22 --in "Rhythm Box MFX.aaxplugin" --out "Rhythm Box MFX.aaxplugin" --wcguid 58D90430-45D6-11EF-A0AD-005056920FF7 --signid "7d9e5bc7959592c7d6ea1cf56f5d826dca0af5cb" --autoinstall off
+
+2 :: CODE SIGN INSTALLER
+"\signtool.exe" sign /tr http://timestamp.sectigo.com /td sha256 /fd sha256 /a "Output\Rhythm Box Setup.exe"

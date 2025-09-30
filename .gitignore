@@ -1,0 +1,56 @@
+# Plugin Scanner
+Plugin Scanner/build
+Plugin Scanner/build*
+Plugin Scanner/out
+Plugin Scanner/Builds
+Plugin Scanner/Builds/*
+Plugin Scanner/JuceLibraryCode/*
+
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.pkg
+*.zip
+
+.DS_Store
+Builds/*
+JuceLibraryCode/*
+
+# MFX
+MFX/Builds
+MFX/Builds/*
+MFX/JuceLibraryCode/*
+
+# MFX LITE
+MFX LITE/Builds
+MFX LITE/Builds/*
+MFX LITE/JuceLibraryCode/*

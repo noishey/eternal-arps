@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<SamplerSounds>
+  <Sound rootNote="48" rangeStart="24" rangeEnd="49" sample="C1.wav"/>
+  <Sound rootNote="51" rangeStart="50" rangeEnd="52" sample="D#1.wav"/>
+  <Sound rootNote="54" rangeStart="53" rangeEnd="55" sample="F#1.wav"/>
+  <Sound rootNote="57" rangeStart="56" rangeEnd="58" sample="A1.wav"/>
+  <Sound rootNote="60" rangeStart="59" rangeEnd="61" sample="C2.wav"/>
+  <Sound rootNote="63" rangeStart="62" rangeEnd="64" sample="D#2.wav"/>
+  <Sound rootNote="66" rangeStart="65" rangeEnd="67" sample="F#2.wav"/>
+  <Sound rootNote="69" rangeStart="68" rangeEnd="70" sample="A2.wav"/>
+  <Sound rootNote="72" rangeStart="71" rangeEnd="73" sample="C3.wav"/>
+  <Sound rootNote="75" rangeStart="74" rangeEnd="76" sample="D#3.wav"/>
+  <Sound rootNote="78" rangeStart="77" rangeEnd="79" sample="F#3.wav"/>
+  <Sound rootNote="81" rangeStart="80" rangeEnd="82" sample="A3.wav"/>
+  <Sound rootNote="84" rangeStart="83" rangeEnd="85" sample="C4.wav"/>
+  <Sound rootNote="87" rangeStart="86" rangeEnd="88" sample="D#4.wav"/>
+  <Sound rootNote="90" rangeStart="89" rangeEnd="108" sample="F#4.wav"/>
+</SamplerSounds>

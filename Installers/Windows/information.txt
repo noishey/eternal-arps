@@ -1,0 +1,6 @@
+Please refer to the DAW Compatibility in the               
+https://www.pitchinnovations.com/         
+website and install the correct plugin format for your DAW.
+
+Please make sure you have the latest compatible Redistributable for your device.
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version

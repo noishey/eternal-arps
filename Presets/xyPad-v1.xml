@@ -1,0 +1,1753 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Presets>
+  <Preset groupId="1" id="45118406" qOffset="1" fOffset="0.541" evenOffset="0.006"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="48401490" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.575" evenOffset="0" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="59480239" qOffset="1" fOffset="0.584" evenOffset="0.003"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="98205484" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.601" evenOffset="0.003" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="68448424" qOffset="1" fOffset="0.604" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="30878641" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.595" evenOffset="0.011" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="15700382" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.61" evenOffset="0" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="68359999" qOffset="1" fOffset="0.485" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="10312360" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.485" evenOffset="0.875" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="72731937" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.485" evenOffset="0.858" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="20571705" qOffset="1" fOffset="0.485" evenOffset="0.75"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="55095857" qOffset="1" fOffset="0.485" evenOffset="0.609"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="11044252" qOffset="1" fOffset="0.485" evenOffset="0.55"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="12386700" qOffset="1" fOffset="0.485" evenOffset="0.326"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="70805675" qOffset="1" fOffset="0.485" evenOffset="0.296"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="76979309" qOffset="1" fOffset="0.485" evenOffset="0.281"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="59464490" qOffset="1" fOffset="0.485" evenOffset="0.173"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="82078442" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.485" evenOffset="0.14" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="15354719" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.485" evenOffset="0.106" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="39581861" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.485" evenOffset="0.073" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="55508946" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.485" evenOffset="0.048" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="74326245" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.485" evenOffset="0.021" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="76870507" qOffset="1" fOffset="0.516" evenOffset="0.547"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="73503455" qOffset="1" fOffset="0.656" evenOffset="0.552"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="94708138" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.658" evenOffset="0.552" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="55150207" qOffset="1" fOffset="0.677" evenOffset="0.552"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="71207746" qOffset="1" fOffset="0.817" evenOffset="0.552"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="23648177" qOffset="1" fOffset="0.865" evenOffset="0.552"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="63537833" qOffset="1" fOffset="0.885" evenOffset="0.552"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="49980583" qOffset="1" fOffset="0.906" evenOffset="0.552"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="15033903" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.927" evenOffset="0.552" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="39087750" qOffset="1" fOffset="0.927" evenOffset="0.175"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="33134159" qOffset="1" fOffset="0.906" evenOffset="0.175"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="64807182" qOffset="1" fOffset="0.906" evenOffset="0.194"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="27460531" qOffset="1" fOffset="0.906" evenOffset="0.258"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="56909902" qOffset="1" fOffset="0.906" evenOffset="0.302"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="79386132" qOffset="1" fOffset="0.906" evenOffset="0.323"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="55803247" qOffset="1" fOffset="0.906" evenOffset="0.36"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="23080592" qOffset="1" fOffset="0.906" evenOffset="0.425"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="12537131" qOffset="1" fOffset="0.518" evenOffset="0.894"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="82698599" qOffset="1" fOffset="0.517" evenOffset="0.966"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="45356399" qOffset="1" fOffset="0.517" evenOffset="0.798"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="47297219" qOffset="1" fOffset="0.517" evenOffset="0.75"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="40447535" qOffset="1" fOffset="0.652" evenOffset="0.725"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="25423764" qOffset="1" fOffset="0.65" evenOffset="0.846"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="98609385" qOffset="1" fOffset="0.65" evenOffset="0.904"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="67307701" qOffset="1" fOffset="0.6499999761581421"
+          evenOffset="0.9490000605583191" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="1" id="59217226" qOffset="1" fOffset="0.502" evenOffset="0.01"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="54789474" qOffset="1" fOffset="0.502" evenOffset="0.083"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="89033658" qOffset="1" fOffset="0.504" evenOffset="0.412"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="57269312" qOffset="1" fOffset="0.504" evenOffset="0.604"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="37539061" qOffset="1" fOffset="0.504" evenOffset="0.631"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="11750395" qOffset="1" fOffset="0.504" evenOffset="0.696"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="75630219" qOffset="1" fOffset="0.503" evenOffset="0.719"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="52008687" qOffset="1" fOffset="0.504" evenOffset="0.748"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="92034063" qOffset="1" fOffset="0.502" evenOffset="0.812"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="88347666" qOffset="1" fOffset="0.503000020980835"
+          evenOffset="0.8960000276565552" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="1" id="14771875" qOffset="1" fOffset="0.504" evenOffset="0.929"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="37414274" qOffset="1" fOffset="0.5040000081062317"
+          evenOffset="0.9789999723434448" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="4" id="68647674" qOffset="1" fOffset="0.518" evenOffset="0.072"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="98308492" qOffset="1" fOffset="0.518" evenOffset="0.146"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="37489678" qOffset="1" fOffset="0.518" evenOffset="0.161"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="96484854" qOffset="1" fOffset="0.518" evenOffset="0.18"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="87602554" qOffset="1" fOffset="0.518" evenOffset="0.196"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="58820794" qOffset="1" fOffset="0.518" evenOffset="0.213"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="54788624" qOffset="1" fOffset="0.5180000066757202"
+          evenOffset="0.2690000236034393" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="4" id="27809318" qOffset="1" fOffset="0.518" evenOffset="0.304"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="85088471" qOffset="1" fOffset="0.518" evenOffset="0.323"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="42788241" qOffset="1" fOffset="0.518" evenOffset="0.338"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="78046431" qOffset="1" fOffset="0.518" evenOffset="0.375"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="49406477" qOffset="1" fOffset="0.516" evenOffset="0.451"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="48908796" qOffset="1" fOffset="0.516" evenOffset="0.5"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="16088216" qOffset="1" fOffset="0.516" evenOffset="0.625"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="31051546" qOffset="1" fOffset="0.516" evenOffset="0.771"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="80123292" qOffset="1" fOffset="0.516" evenOffset="0.668"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="43744360" qOffset="1" fOffset="0.516" evenOffset="0.7"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="97206126" qOffset="1" fOffset="0.516" evenOffset="0.813"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="10595182" qOffset="1" fOffset="0.516" evenOffset="0.923"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="73289286" qOffset="1" fOffset="0.516" evenOffset="1"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="13893982" qOffset="1" fOffset="0.511" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="63577008" qOffset="1" fOffset="0.545" evenOffset="0.132"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="48666740" qOffset="1" fOffset="0.545" evenOffset="0.17"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="75649389" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.012" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="60901921" qOffset="1" fOffset="0.558" evenOffset="0.043"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="74202519" qOffset="1" fOffset="0.538" evenOffset="0.088"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="68702972" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.11" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="65154741" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.126" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="53958150" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.139" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="80252482" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.172" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="64942771" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.199" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="31536186" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.221" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="16966783" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.235" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="34741586" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.264" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="14545920" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.288" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="16189482" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.302" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="35545561" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.317" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="29026839" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.335" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="54639960" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.355" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="30230473" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.377" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="40607167" qOffset="1" fOffset="0.333" evenOffset="0.662"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="61592045" qOffset="1" fOffset="0.331" evenOffset="0.724"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="44185840" qOffset="1" fOffset="0.331" evenOffset="0.739"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="61064929" qOffset="1" fOffset="0.331" evenOffset="0.76"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="62118331" qOffset="1" fOffset="0.331" evenOffset="0.831"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="99856898" qOffset="1" fOffset="0.331" evenOffset="0.864"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="13880845" qOffset="1" fOffset="0.331" evenOffset="0.9"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="15007894" qOffset="1" fOffset="0.354" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="48407491" qOffset="1" fOffset="0.354" evenOffset="0.019"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="11119649" qOffset="1" fOffset="0.354" evenOffset="0.042"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="35506520" qOffset="1" fOffset="0.358" evenOffset="0.195"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="45555614" qOffset="1" fOffset="0.358" evenOffset="0.271"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="82048942" qOffset="1" fOffset="0.358" evenOffset="0.32"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="91066424" qOffset="1" fOffset="0.357" evenOffset="0.625"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="33851113" qOffset="1" fOffset="0.358" evenOffset="0.769"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="40236609" qOffset="1" fOffset="0.357" evenOffset="0.875"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="41487327" qOffset="1" fOffset="0.357" evenOffset="0.892"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="10635505" qOffset="1" fOffset="0.357" evenOffset="0.947"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="5" id="60296257" qOffset="1" fOffset="0.389" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="15926682" qOffset="1" fOffset="0.387" evenOffset="0.065"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="80687144" qOffset="1" fOffset="0.387" evenOffset="0.108"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="23397441" qOffset="1" fOffset="0.387" evenOffset="0.165"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="49926552" qOffset="1" fOffset="0.387" evenOffset="0.237"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="15852132" qOffset="1" fOffset="0.387" evenOffset="0.269"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="92613675" qOffset="1" fOffset="0.387" evenOffset="0.29"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="91385561" qOffset="1" fOffset="0.387" evenOffset="0.314"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="77094477" qOffset="1" fOffset="0.387" evenOffset="0.351"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="49472776" qOffset="1" fOffset="0.387" evenOffset="0.985"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="83202353" qOffset="1" fOffset="0.417" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="39553772" qOffset="1" fOffset="0.4" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="58031878" qOffset="1" fOffset="0.4" evenOffset="0.05"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="15786985" qOffset="1" fOffset="0.402" evenOffset="0.063"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="44679960" qOffset="1" fOffset="0.402" evenOffset="0.257"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="57000084" qOffset="1" fOffset="0.402" evenOffset="0.4"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="31799830" qOffset="1" fOffset="0.42" evenOffset="0.312"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="19142074" qOffset="1" fOffset="0.425" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="93183351" qOffset="1" fOffset="0.425" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="21887727" qOffset="1" fOffset="0.425" evenOffset="0.1"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="39221291" qOffset="1" fOffset="0.425" evenOffset="0.213"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="90806008" qOffset="1" fOffset="0.425" evenOffset="0.227"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="70842128" qOffset="1" fOffset="0.42" evenOffset="0.203"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="72590991" qOffset="1" fOffset="0.42" evenOffset="0.222"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="18014263" qOffset="1" fOffset="0.42" evenOffset="0.082"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="14989402" qOffset="1" fOffset="0.433" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="37340515" qOffset="1" fOffset="0.433" evenOffset="0.014"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="62858481" qOffset="1" fOffset="0.433" evenOffset="0.126"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="81042266" qOffset="1" fOffset="0.427" evenOffset="0.423"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="41726375" qOffset="1" fOffset="0.427" evenOffset="0.467"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="62997102" qOffset="1" fOffset="0.4270000159740448"
+          evenOffset="0.4890000224113464" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="2" id="14795365" qOffset="1" fOffset="0.427" evenOffset="0.533"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="42912394" qOffset="1" fOffset="0.427" evenOffset="0.55"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="30148366" qOffset="1" fOffset="0.427" evenOffset="0.658"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="26791426" qOffset="1" fOffset="0.427" evenOffset="0.883"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="71275668" qOffset="1" fOffset="0.427" evenOffset="0.908"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="55485163" qOffset="1" fOffset="0.427" evenOffset="0.929"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="15046373" qOffset="1" fOffset="0.429" evenOffset="0.04"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="80628962" qOffset="1" fOffset="0.442" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="26615321" qOffset="1" fOffset="0.442" evenOffset="0.052"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="90825937" qOffset="1" fOffset="0.442" evenOffset="0.077"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="39334705" qOffset="1" fOffset="0.442" evenOffset="0.15"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="12066725" qOffset="1" fOffset="0.442" evenOffset="0.177"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="94275124" qOffset="1" fOffset="0.442" evenOffset="0.225"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="98071493" qOffset="1" fOffset="0.442" evenOffset="0.25"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="58403957" qOffset="1" fOffset="0.442" evenOffset="0.3"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="50164753" qOffset="1" fOffset="0.442" evenOffset="0.396"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="97704914" qOffset="1" fOffset="0.442" evenOffset="0.425"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="91264770" qOffset="1" fOffset="0.442" evenOffset="0.652"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="10414922" qOffset="1" fOffset="0.442" evenOffset="0.696"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="13466447" qOffset="1" fOffset="0.442" evenOffset="0.723"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="13434860" qOffset="1" fOffset="0.442" evenOffset="0.75"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="48444373" qOffset="1" fOffset="0.442" evenOffset="0.8"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="82078177" qOffset="1" fOffset="0.442" evenOffset="0.825"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="87954753" qOffset="1" fOffset="0.442" evenOffset="0.875"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="93183180" qOffset="1" fOffset="0.45" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="74204262" qOffset="1" fOffset="0.45" evenOffset="0.023"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="47816302" qOffset="1" fOffset="0.45" evenOffset="0.1"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="70131246" qOffset="1" fOffset="0.45" evenOffset="0.125"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="50049944" qOffset="1" fOffset="0.45" evenOffset="0.177"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="74462250" qOffset="1" fOffset="0.45" evenOffset="0.225"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="15277662" qOffset="1" fOffset="0.45" evenOffset="0.375"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="73051263" qOffset="1" fOffset="0.45" evenOffset="0.45"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="37978957" qOffset="1" fOffset="0.45" evenOffset="0.477"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="21978007" qOffset="1" fOffset="0.45" evenOffset="0.525"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="37052153" qOffset="1" fOffset="0.45" evenOffset="0.565"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="42838153" qOffset="1" fOffset="0.449999988079071"
+          evenOffset="0.6010000109672546" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="3" id="33892391" qOffset="1" fOffset="0.45" evenOffset="0.825"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="5" id="22096921" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.458" evenOffset="0" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="5" id="15007935" qOffset="1" fOffset="0.458" evenOffset="0.082"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="5" id="78394888" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.458" evenOffset="0.079" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="88087848" qOffset="1" fOffset="0.458" evenOffset="0.146"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="24060797" qOffset="1" fOffset="0.458" evenOffset="0.165"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="74339755" qOffset="1" fOffset="0.458" evenOffset="0.225"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="64719753" qOffset="1" fOffset="0.458" evenOffset="0.248"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="65626892" qOffset="1" fOffset="0.458" evenOffset="0.412"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="32031487" qOffset="1" fOffset="0.458" evenOffset="0.477"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="29420813" qOffset="1" fOffset="0.458" evenOffset="0.498"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="5" id="23359192" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.458" evenOffset="0.546" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="5" id="63397589" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.458" evenOffset="0.919" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="97437211" qOffset="1" fOffset="0.458" evenOffset="0.956"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="92147662" qOffset="1" fOffset="0.458" evenOffset="0.973"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="93517500" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.468" evenOffset="0" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="52723415" qOffset="1" fOffset="0.469" evenOffset="0.635"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="31113363" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.469" evenOffset="0.998" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="66070496" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.558" evenOffset="0.402" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="87007859" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.567" evenOffset="0" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="42621586" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.567" evenOffset="0.187" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="38207294" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.567" evenOffset="0.217" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="27616783" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.567" evenOffset="0.252" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="77066131" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.567" evenOffset="0.29" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="3" id="26467642" qOffset="1" fOffset="0.575" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="60455322" qOffset="1" fOffset="0.575" evenOffset="0.023"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="21474889" qOffset="1" fOffset="0.575" evenOffset="0.05"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="79117884" qOffset="1" fOffset="0.575" evenOffset="0.077"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="65000584" qOffset="1" fOffset="0.575" evenOffset="0.102"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="21686765" qOffset="1" fOffset="0.575" evenOffset="0.125"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="87013879" qOffset="1" fOffset="0.575" evenOffset="0.15"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="70514947" qOffset="1" fOffset="0.575" evenOffset="0.248"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="68355286" qOffset="1" fOffset="0.575" evenOffset="0.312"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="21100969" qOffset="1" fOffset="0.575" evenOffset="0.348"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="26744540" qOffset="1" fOffset="0.575" evenOffset="0.448"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="20044623" qOffset="1" fOffset="0.575" evenOffset="0.477"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="14040093" qOffset="1" fOffset="0.575" evenOffset="0.625"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="5" id="62445260" qOffset="1" fOffset="0.585" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="5" id="23650619" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.585" evenOffset="0.085" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="74948193" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.593" evenOffset="0" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="98207365" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.61" evenOffset="0.077" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="39360701" qOffset="1" fOffset="0.6100000143051147"
+          evenOffset="0.1260000020265579" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="1" id="72629298" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.61" evenOffset="0.173" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="57732234" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.61" evenOffset="0.202" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="25418174" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.61" evenOffset="0.248" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="98618866" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.61" evenOffset="0.281" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="71494555" qOffset="1" fOffset="0.6100000143051147"
+          evenOffset="0.4720000326633453" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="1" id="69351678" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.61" evenOffset="0.548" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="4" id="98723579" qOffset="1" fOffset="0.817" evenOffset="0.979"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="19082612" qOffset="1" fOffset="0.817" evenOffset="0.929"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="87174836" qOffset="1" fOffset="0.817" evenOffset="0.894"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="75912265" qOffset="1" fOffset="0.817" evenOffset="0.875"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="90062694" qOffset="1" fOffset="0.817" evenOffset="0.856"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="38336917" qOffset="1" fOffset="0.817" evenOffset="0.679"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="92463830" qOffset="1" fOffset="0.817" evenOffset="0.625"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="12287650" qOffset="1" fOffset="0.817" evenOffset="0.604"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="34989571" qOffset="1" fOffset="0.817" evenOffset="0.283"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="54516410" qOffset="1" fOffset="0.817" evenOffset="0.179"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="87326161" qOffset="1" fOffset="0.826" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="70681026" qOffset="1" fOffset="0.83" evenOffset="0.118"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="90648880" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.831" evenOffset="0.25" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="4" id="74355725" qOffset="1" fOffset="0.83" evenOffset="0.277"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="63127543" qOffset="1" fOffset="0.831" evenOffset="0.298"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="85955585" qOffset="1" fOffset="0.831" evenOffset="0.329"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="12124353" qOffset="1" fOffset="0.831" evenOffset="0.367"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="43291264" qOffset="1" fOffset="0.831" evenOffset="0.454"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="93121094" qOffset="1" fOffset="0.831" evenOffset="0.704"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="94218475" qOffset="1" fOffset="0.831" evenOffset="0.796"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="68264865" qOffset="1" fOffset="0.831" evenOffset="0.85"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="99961623" qOffset="1" fOffset="0.831" evenOffset="0.867"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="16238341" qOffset="1" fOffset="0.831" evenOffset="0.99"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="84504572" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.844" evenOffset="0.002" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="45375403" qOffset="1" fOffset="0.844" evenOffset="0.052"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="54453026" qOffset="1" fOffset="0.844" evenOffset="0.133"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="21455759" qOffset="1" fOffset="0.844" evenOffset="0.179"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="57950819" qOffset="1" fOffset="0.854" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="85370642" qOffset="1" fOffset="0.854" evenOffset="0.015"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="13946964" qOffset="1" fOffset="0.856" evenOffset="0.062"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="78817582" qOffset="1" fOffset="0.854" evenOffset="0.085"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="28333541" qOffset="1" fOffset="0.854" evenOffset="0.1"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="40228467" qOffset="1" fOffset="0.854" evenOffset="0.162"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="91139130" qOffset="1" fOffset="0.854" evenOffset="0.185"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="50295954" qOffset="1" fOffset="0.854" evenOffset="0.208"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="73803962" qOffset="1" fOffset="0.854" evenOffset="0.333"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="95552525" qOffset="1" fOffset="0.854" evenOffset="0.371"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="19918364" qOffset="1" fOffset="0.854" evenOffset="0.41"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="69839572" qOffset="1" fOffset="0.854" evenOffset="0.498"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="63935074" qOffset="1" fOffset="0.854" evenOffset="0.583"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="57256085" qOffset="1" fOffset="0.854" evenOffset="0.856"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="67828138" qOffset="1" fOffset="0.854" evenOffset="0.917"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="86419434" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.865" evenOffset="0" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="19612420" qOffset="1" fOffset="0.865" evenOffset="0.031"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="20289705" qOffset="1" fOffset="0.865" evenOffset="0.054"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="78244886" qOffset="1" fOffset="0.865" evenOffset="0.177"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="87079532" qOffset="1" fOffset="0.342" evenOffset="0.977"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="92886670" qOffset="1" fOffset="0.342" evenOffset="0.925"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="26167230" qOffset="1" fOffset="0.342" evenOffset="0.937"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="37812323" qOffset="1" fOffset="0.342" evenOffset="0.946"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="67547403" qOffset="1" fOffset="0.342" evenOffset="0.998"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="93368287" qOffset="1" fOffset="0.342" evenOffset="0.798"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="65218698" qOffset="1" fOffset="0.342" evenOffset="0.775"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="27020092" qOffset="1" fOffset="0.342" evenOffset="0.75"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="78415082" qOffset="1" fOffset="0.342" evenOffset="0.727"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="27800593" qOffset="1" fOffset="0.342" evenOffset="0.662"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="86497613" qOffset="1" fOffset="0.342" evenOffset="0.602"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="26863829" qOffset="1" fOffset="0.342" evenOffset="0.575"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="74626765" qOffset="1" fOffset="0.342" evenOffset="0.5"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="54590148" qOffset="1" fOffset="0.342" evenOffset="0.437"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="49743233" qOffset="1" fOffset="0.342" evenOffset="0.437"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="46830882" qOffset="1" fOffset="0.353" evenOffset="0.519"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="23237014" qOffset="1" fOffset="0.358" evenOffset="0.555"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="29220034" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.342" evenOffset="0.398" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="1" id="78213543" qOffset="1" fOffset="0.342" evenOffset="0.312"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="76008570" qOffset="1" fOffset="0.342" evenOffset="0.187"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="50015515" qOffset="1" fOffset="0.342" evenOffset="0.148"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="88028249" qOffset="1" fOffset="0.328" evenOffset="0.153"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="12810162" qOffset="1" fOffset="0.343" evenOffset="0.18"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="12104699" qOffset="1" fOffset="0.356" evenOffset="0.088"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="29479118" qOffset="1" fOffset="0.34" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="60617148" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="24502514" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.019" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="32940374" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.019" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="71888271" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.035" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="20216141" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.062" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="31431650" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.106" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="25650521" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.123" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="60842890" qOffset="1" fOffset="0.3330000042915344"
+          evenOffset="0.146000012755394" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="2" id="68039637" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.16" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="86926655" qOffset="1" fOffset="0.3330000042915344"
+          evenOffset="0.1810000091791153" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="2" id="44541179" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.206" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="67118541" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.225" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="15856446" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.248" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="14417383" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.29" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="97810393" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.312" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="16225218" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.35" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="61351045" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.371" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="40099733" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.39" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="89258343" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.436" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="60379106" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.499" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="2" id="94971200" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.333" evenOffset="0.52" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="4" id="53073436" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.339" evenOffset="0" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="4" id="97167583" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.34" evenOffset="0.085" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="4" id="57340517" qOffset="1" fOffset="0.339" evenOffset="0.125"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="29472028" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.34" evenOffset="0.179" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="4" id="30073732" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.34" evenOffset="0.234" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="4" id="84009213" qOffset="1" fOffset="0.339" evenOffset="0.25"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="43217366" qOffset="1" fOffset="0.339" evenOffset="0.303"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="81196321" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.34" evenOffset="0.336" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="4" id="37473978" qOffset="1" fOffset="0.34" evenOffset="0.36"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="34730542" qOffset="1" fOffset="0.339" evenOffset="0.375"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="72607432" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.34" evenOffset="0.39" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="4" id="63606241" qOffset="1" xName="fOffset" yName="evenOffset"
+          fOffset="0.34" evenOffset="0.405" globalOffset="0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111"/>
+  <Preset groupId="4" id="11879347" qOffset="1" fOffset="0.339" evenOffset="0.429"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="78467860" qOffset="1" fOffset="0.339" evenOffset="0.447"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="61924074" qOffset="1" fOffset="0.339" evenOffset="0.465"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="82016120" qOffset="1" fOffset="0.339" evenOffset="0.5"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="35338824" qOffset="1" fOffset="0.339" evenOffset="0.75"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="71756320" qOffset="1" fOffset="0.339" evenOffset="0.844"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="66464005" qOffset="1" fOffset="0.34" evenOffset="0.874"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="31703919" qOffset="1" fOffset="0.341" evenOffset="0.972"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="23663731" qOffset="1" fOffset="0.339" evenOffset="1"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="46678415" qOffset="3" fOffset="0.331" evenOffset="0.977"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="83951310" qOffset="1" fOffset="0.656" evenOffset="0.506"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="86363625" qOffset="1" fOffset="0.656" evenOffset="0.404"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="89465049" qOffset="1" fOffset="0.656" evenOffset="0.367"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="32114820" qOffset="1" fOffset="0.656" evenOffset="0.258"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="50270476" qOffset="1" fOffset="0.656" evenOffset="0.089"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="61215506" qOffset="1" fOffset="0.667" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="97444118" qOffset="1" fOffset="0.667" evenOffset="0.019"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="12617999" qOffset="1" fOffset="0.167" evenOffset="0.412"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="38355949" qOffset="1" fOffset="0.833" evenOffset="0.43"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="93645642" qOffset="1" fOffset="0.167" evenOffset="0.056"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="43846549" qOffset="1" fOffset="0.167" evenOffset="0.062"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="77084214" qOffset="1" fOffset="0.167" evenOffset="0.079"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="69994515" qOffset="1" fOffset="0.167" evenOffset="0.104"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="99969214" qOffset="1" fOffset="0.167" evenOffset="0.125"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="96862240" qOffset="1" fOffset="0.167" evenOffset="0.147"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="41411494" qOffset="1" fOffset="0.167" evenOffset="0.206"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="41329682" qOffset="1" fOffset="0.1669999957084656"
+          evenOffset="0.266" globalOffset="0.0" notesCount="7" loopLength="4"
+          triggers="11111111" mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="74040029" qOffset="1" fOffset="0.167" evenOffset="0.295"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="30627407" qOffset="1" fOffset="0.167" evenOffset="0.314"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="31060503" qOffset="1" fOffset="0.167" evenOffset="0.354"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="77751031" qOffset="1" fOffset="0.167" evenOffset="0.372"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="81158831" qOffset="1" fOffset="0.167" evenOffset="0.459"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="47535648" qOffset="1" fOffset="0.167" evenOffset="0.479"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="66992441" qOffset="1" fOffset="0.167" evenOffset="0.501"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="23592323" qOffset="1" fOffset="0.167" evenOffset="0.522"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="14078028" qOffset="1" fOffset="0.167" evenOffset="0.561"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="29932358" qOffset="1" fOffset="0.167" evenOffset="0.624"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="73332899" qOffset="1" fOffset="0.167" evenOffset="0.667"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="79174522" qOffset="1" fOffset="0.167" evenOffset="0.728"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="90115044" qOffset="1" fOffset="0.1669999957084656"
+          evenOffset="0.7690000534057617" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="1111111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="2" id="55189857" qOffset="1" fOffset="0.167" evenOffset="0.832"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="90911381" qOffset="1" fOffset="0.167" evenOffset="0.887"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="64507992" qOffset="1" fOffset="0.167" evenOffset="1"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="54702659" qOffset="1" fOffset="0.167" evenOffset="0.188"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="75537135" qOffset="1" fOffset="0.254" evenOffset="0.117"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="26863319" qOffset="1" fOffset="0.258" evenOffset="0.18"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="68248447" qOffset="1" fOffset="0.261" evenOffset="0.221"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="19077466" qOffset="1" fOffset="0.259" evenOffset="0.248"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="14975183" qOffset="1" fOffset="0.258" evenOffset="0.291"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="65817987" qOffset="1" fOffset="0.258" evenOffset="0.321"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="34630073" qOffset="1" fOffset="0.258" evenOffset="0.353"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="24414603" qOffset="1" fOffset="0.258" evenOffset="0.428"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="96083036" qOffset="1" fOffset="0.258" evenOffset="0.552"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="31485011" qOffset="1" fOffset="0.258" evenOffset="0.625"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="14329334" qOffset="1" fOffset="0.258" evenOffset="0.662"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="95705460" qOffset="1" fOffset="0.258" evenOffset="0.726"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="16995622" qOffset="1" fOffset="0.258" evenOffset="0.851"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="42064355" qOffset="1" fOffset="0.258" evenOffset="0.979"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="32097187" qOffset="1" fOffset="0.245" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="74626553" qOffset="1" fOffset="0.245" evenOffset="0.036"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="28842964" qOffset="1" fOffset="0.24" evenOffset="0.219"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="32928591" qOffset="1" fOffset="0.24" evenOffset="0.219"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="31276097" qOffset="1" fOffset="0.24" evenOffset="0.281"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="13738695" qOffset="1" fOffset="0.24" evenOffset="0.3"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="77450704" qOffset="1" fOffset="0.24" evenOffset="0.322"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="26531286" qOffset="1" fOffset="0.24" evenOffset="0.341"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="86618422" qOffset="1" fOffset="0.24" evenOffset="0.358"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="72352090" qOffset="1" fOffset="0.24" evenOffset="0.376"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="80566522" qOffset="1" fOffset="0.24" evenOffset="0.406"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="70117812" qOffset="1" fOffset="0.24" evenOffset="0.429"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="33973418" qOffset="1" fOffset="0.24" evenOffset="0.447"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="62480177" qOffset="1" fOffset="0.24" evenOffset="0.511"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="10360996" qOffset="1" fOffset="0.24" evenOffset="0.656"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="29003429" qOffset="1" fOffset="0.24" evenOffset="0.717"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="17575937" qOffset="1" fOffset="0.24" evenOffset="0.762"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="59474294" qOffset="1" fOffset="0.24" evenOffset="0.783"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="73136043" qOffset="1" fOffset="0.24" evenOffset="0.877"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="54461470" qOffset="1" fOffset="0.24" evenOffset="0.927"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="89190147" qOffset="1" fOffset="0.24" evenOffset="0.948"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="86309379" qOffset="1" fOffset="0.211" evenOffset="0.369"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="20935001" qOffset="1" fOffset="0.211" evenOffset="0.337"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="34637981" qOffset="1" fOffset="0.211" evenOffset="0.32"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="13981385" qOffset="1" fOffset="0.211" evenOffset="0.305"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="28373532" qOffset="1" fOffset="0.211" evenOffset="0.288"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="51460643" qOffset="1" fOffset="0.211" evenOffset="0.273"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="83384151" qOffset="1" fOffset="0.211" evenOffset="0.26"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="86499862" qOffset="1" fOffset="0.211" evenOffset="0.24"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="67591709" qOffset="1" fOffset="0.211" evenOffset="0.226"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="10089259" qOffset="1" fOffset="0.211" evenOffset="0.196"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="92104276" qOffset="1" fOffset="0.211" evenOffset="0.16"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="35035923" qOffset="1" fOffset="0.211" evenOffset="0.114"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="69116787" qOffset="1" fOffset="0.211" evenOffset="0.101"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="85300457" qOffset="1" fOffset="0.211" evenOffset="0.088"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="95819428" qOffset="1" fOffset="0.211" evenOffset="0.024"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="28664230" qOffset="1" fOffset="0.2" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="77977969" qOffset="1" fOffset="0.2" evenOffset="0.062"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="75179788" qOffset="1" fOffset="0.2" evenOffset="0.15"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="86556430" qOffset="1" fOffset="0.2" evenOffset="0.163"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="49221668" qOffset="1" fOffset="0.2" evenOffset="0.176"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="36010543" qOffset="1" fOffset="0.2" evenOffset="0.197"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="73641326" qOffset="1" fOffset="0.2" evenOffset="0.348"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="52467670" qOffset="1" fOffset="0.2" evenOffset="0.377"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="13337011" qOffset="1" fOffset="0.2" evenOffset="0.403"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="37732545" qOffset="1" fOffset="0.2" evenOffset="0.437"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="13037766" qOffset="1" fOffset="0.2" evenOffset="0.5"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="87269069" qOffset="1" fOffset="0.2" evenOffset="0.6"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="58155766" qOffset="1" fOffset="0.2" evenOffset="0.673"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="42044008" qOffset="1" fOffset="0.2" evenOffset="0.751"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="75479319" qOffset="1" fOffset="0.143" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="74805678" qOffset="1" fOffset="0.143" evenOffset="0.052"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="64942425" qOffset="1" fOffset="0.143" evenOffset="0.106"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="57801795" qOffset="1" fOffset="0.143" evenOffset="0.141"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="58747251" qOffset="1" fOffset="0.143" evenOffset="0.179"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="68231700" qOffset="1" fOffset="0.143" evenOffset="0.233"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="90932322" qOffset="1" fOffset="0.143" evenOffset="0.25"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="44333123" qOffset="1" fOffset="0.143" evenOffset="0.266"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="31965413" qOffset="1" fOffset="0.143" evenOffset="0.285"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="11195649" qOffset="1" fOffset="0.143" evenOffset="0.337"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="60339727" qOffset="1" fOffset="0.143" evenOffset="0.447"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="23410887" qOffset="1" fOffset="0.143" evenOffset="0.484"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="97010587" qOffset="1" fOffset="0.143" evenOffset="0.555"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="22866024" qOffset="1" fOffset="0.143" evenOffset="0.68"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="13688780" qOffset="1" fOffset="0.143" evenOffset="0.734"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="41410319" qOffset="1" fOffset="0.143" evenOffset="0.765"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="82720138" qOffset="1" fOffset="0.143" evenOffset="0.894"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="67914727" qOffset="1" fOffset="0.143" evenOffset="0.925"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="43543645" qOffset="1" fOffset="0.131" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="13555152" qOffset="1" fOffset="0.127" evenOffset="0.131"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="81322531" qOffset="1" fOffset="0.127" evenOffset="0.116"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="13560888" qOffset="1" fOffset="0.127" evenOffset="0.181"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="57894255" qOffset="1" fOffset="0.127" evenOffset="0.235"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="43710048" qOffset="1" fOffset="0.127" evenOffset="0.249"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="15749212" qOffset="1" fOffset="0.1" evenOffset="0.178"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="28770643" qOffset="1" fOffset="0.1" evenOffset="0.3"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="55879834" qOffset="1" fOffset="0.1" evenOffset="0.376"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="83596154" qOffset="1" fOffset="0.1" evenOffset="0.348"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="64669351" qOffset="1" fOffset="0.1" evenOffset="0.429"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="52546389" qOffset="1" fOffset="0.1" evenOffset="0.471"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="64061525" qOffset="1" fOffset="0.1" evenOffset="0.526"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="32580654" qOffset="1" fOffset="0.1" evenOffset="0.576"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="72095285" qOffset="1" fOffset="0.042" evenOffset="0.229"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="29747577" qOffset="1" fOffset="0.446" evenOffset="0.643"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="49165625" qOffset="1" fOffset="0.446" evenOffset="0.696"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="45898050" qOffset="1" fOffset="0.448" evenOffset="0.761"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="63013598" qOffset="1" fOffset="0.448" evenOffset="0.72"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="58691346" qOffset="1" fOffset="0.448" evenOffset="0.673"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="92498632" qOffset="1" fOffset="0.448" evenOffset="0.616"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="57215625" qOffset="1" fOffset="0.448" evenOffset="0.552"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="29424992" qOffset="1" fOffset="0.448" evenOffset="0.511"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="10772732" qOffset="1" fOffset="0.448" evenOffset="0.467"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="28483485" qOffset="1" fOffset="0.448" evenOffset="0.428"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="13197949" qOffset="1" fOffset="0.448" evenOffset="0.405"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="77600828" qOffset="1" fOffset="0.448" evenOffset="0.385"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="96370826" qOffset="1" fOffset="0.448" evenOffset="0.301"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="51064150" qOffset="1" fOffset="0.4480000138282776"
+          evenOffset="0.261000007390976" globalOffset="0.0" notesCount="7"
+          loopLength="4" triggers="11111111" mutes="11111" xName="fOffset"
+          yName="evenOffset"/>
+  <Preset groupId="2" id="28215929" qOffset="1" fOffset="0.448" evenOffset="0.195"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="11111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="90120374" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="55897541" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="56016493" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="60362699" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="68837687" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="36372160" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="83780292" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="79990630" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="88489275" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="12819604" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="88133701" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="60841683" qOffset="1" fOffset="0.127" evenOffset="0.087"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="92029614" qOffset="1" fOffset="0.742" evenOffset="0.18"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="99235414" qOffset="1" fOffset="0.742" evenOffset="0.18"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="50688631" qOffset="1" fOffset="0.74" evenOffset="0.321"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="65124576" qOffset="1" fOffset="0.74" evenOffset="0.283"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="14177569" qOffset="1" fOffset="0.74" evenOffset="0.303"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="92767643" qOffset="1" fOffset="0.74" evenOffset="0.322"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="96073395" qOffset="1" fOffset="0.74" evenOffset="0.322"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="52553186" qOffset="1" fOffset="0.74" evenOffset="0.345"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="79578262" qOffset="1" fOffset="0.74" evenOffset="0.367"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="83617670" qOffset="1" fOffset="0.74" evenOffset="0.407"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="88968111" qOffset="1" fOffset="0.74" evenOffset="0.449"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="18186627" qOffset="1" fOffset="0.74" evenOffset="0.472"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="49188616" qOffset="1" fOffset="0.74" evenOffset="0.53"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="46367502" qOffset="1" fOffset="0.74" evenOffset="0.573"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="16501603" qOffset="1" fOffset="0.74" evenOffset="0.604"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="98664890" qOffset="1" fOffset="0.74" evenOffset="0.717"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="57616806" qOffset="1" fOffset="0.74" evenOffset="0.782"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="80914473" qOffset="1" fOffset="0.74" evenOffset="0.844"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="47103111" qOffset="1" fOffset="0.74" evenOffset="0.969"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="41838126" qOffset="1" fOffset="0.51" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="4" id="50476586" qOffset="1" fOffset="0.509" evenOffset="0.045"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="12139851" qOffset="1" fOffset="0.516" evenOffset="0.719"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="3" id="12657560" qOffset="1" fOffset="0.45" evenOffset="0.977"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="1111111" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="2" id="68052536" qOffset="1" fOffset="0.127" evenOffset="0.084"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          mutes="" xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="1" id="48867085" qOffset="1" fOffset="0.127" evenOffset="0.035"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="45882737" qOffset="1" fOffset="0.909" evenOffset="0.079"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="59649917" qOffset="1" fOffset="0.909" evenOffset="0.285"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="88734935" qOffset="1" fOffset="0.909" evenOffset="0.204"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="25852339" qOffset="1" fOffset="0.909" evenOffset="0.238"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="14305530" qOffset="1" fOffset="0.909" evenOffset="0.421"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="70271285" qOffset="1" fOffset="0.909" evenOffset="0.529"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="58857817" qOffset="1" fOffset="0.909" evenOffset="0.604"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="93035843" qOffset="1" fOffset="0.909" evenOffset="0.625"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="28315665" qOffset="1" fOffset="0.909" evenOffset="0.653"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="38923434" qOffset="1" fOffset="0.909" evenOffset="0.683"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="14887590" qOffset="1" fOffset="0.909" evenOffset="0.721"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="12123040" qOffset="1" fOffset="0.909" evenOffset="0.749"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="23150948" qOffset="1" fOffset="0.909" evenOffset="0.781"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="50838927" qOffset="1" fOffset="0.909" evenOffset="0.806"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="76456108" qOffset="1" fOffset="0.909" evenOffset="0.83"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="66956315" qOffset="1" fOffset="0.909" evenOffset="0.84"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="33561838" qOffset="1" fOffset="0.909" evenOffset="0.903"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="58013032" qOffset="1" fOffset="0.909" evenOffset="0.863"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="88407641" qOffset="1" fOffset="0.909" evenOffset="1"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="66564736" qOffset="1" fOffset="0.909" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="11923422" qOffset="1" fOffset="0.909" evenOffset="0.057"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="61890854" qOffset="1" fOffset="0.909" evenOffset="0.09"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="6" id="37035770" qOffset="1" fOffset="0.909" evenOffset="0.147"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="91284466" qOffset="1" fOffset="0.923" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="96192356" qOffset="1" fOffset="0.923" evenOffset="0.079"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="55339530" qOffset="1" fOffset="0.923" evenOffset="0.163"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="78643132" qOffset="1" fOffset="0.923" evenOffset="0.183"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="88498578" qOffset="1" fOffset="0.923" evenOffset="0.202"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="72919401" qOffset="1" fOffset="0.923" evenOffset="0.24"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="31962913" qOffset="1" fOffset="0.923" evenOffset="0.308"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="76880566" qOffset="1" fOffset="0.923" evenOffset="0.395"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="96523455" qOffset="1" fOffset="0.923" evenOffset="0.433"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="33884630" qOffset="1" fOffset="0.923" evenOffset="0.452"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="58222010" qOffset="1" fOffset="0.923" evenOffset="0.491"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="18802278" qOffset="1" fOffset="0.923" evenOffset="0.549"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="59939513" qOffset="1" fOffset="0.923" evenOffset="0.577"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="26238585" qOffset="1" fOffset="0.923" evenOffset="0.634"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="79212721" qOffset="1" fOffset="0.923" evenOffset="0.673"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="60585517" qOffset="1" fOffset="0.923" evenOffset="0.703"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="50881687" qOffset="1" fOffset="0.923" evenOffset="0.741"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="22615339" qOffset="1" fOffset="0.923" evenOffset="0.78"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="49208598" qOffset="1" fOffset="0.923" evenOffset="0.856"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="83786214" qOffset="1" fOffset="0.923" evenOffset="0.894"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="62831043" qOffset="1" fOffset="0.923" evenOffset="0.924"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="80322218" qOffset="1" fOffset="0.923" evenOffset="0.949"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="75432234" qOffset="1" fOffset="0.923" evenOffset="0.98"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="7" id="62940800" qOffset="1" fOffset="0.923" evenOffset="1"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="5" id="92826923" qOffset="1" fOffset="0.888" evenOffset="1"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="5" id="34954903" qOffset="1" fOffset="0.888" evenOffset="0"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+  <Preset groupId="5" id="66888128" qOffset="1" fOffset="0.888" evenOffset="0.108"
+          globalOffset="0" notesCount="7" loopLength="4" triggers="11111111"
+          xName="fOffset" yName="evenOffset"/>
+</Presets>

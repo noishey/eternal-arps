@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Tree>
+  <Info name="Harp Patterns I" author="Factory" product="Eternal Arps" version="1.0.0"
+        company="Pitch Innovations" factory="1" description=""/>
+  <InnerPresets>
+    <InnerPreset id="28373532" groupId="1" loopLength="4" notesCount="7" fOffset="0.211"
+                 evenOffset="0.288" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="13981385" groupId="1" loopLength="4" notesCount="7" fOffset="0.211"
+                 evenOffset="0.305" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="51460643" groupId="1" loopLength="4" notesCount="7" fOffset="0.211"
+                 evenOffset="0.273" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="10089259" groupId="1" loopLength="4" notesCount="7" fOffset="0.211"
+                 evenOffset="0.196" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="69116787" groupId="1" loopLength="4" notesCount="7" fOffset="0.211"
+                 evenOffset="0.101" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+  </InnerPresets>
+  <SoundPreset0 isInitPreset="0">
+    <Info name="ConcertHarp" author="Factory" product="Eternal Arps" version="1.0.0"
+          company="Pitch Innovations" factory="1" description="" dirty="0"
+          lastSelectedFile="."/>
+    <hostManager>
+      <forwardingProcessor savedPluginWindowPosX="-1" savedPluginWindowPosY="200" hostedPluginWindowLastOpenState="1"
+                           identifierString="--0" pluginFileOrIdentifier="" hostType="2"/>
+    </hostManager>
+  </SoundPreset0>
+  <sampler1 attack="0.009999999776482582" decay="0.003199999919161201" sustain="0.8199999928474426"
+            release="1.080000042915344" volume="0.0" transpose="0" preset="01 - ConcertHarp"
+            usingCustomADSRPG="0"/>
+</Tree>

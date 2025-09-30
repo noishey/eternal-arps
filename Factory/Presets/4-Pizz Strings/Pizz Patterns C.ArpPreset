@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Tree>
+  <Info name="Pizz Patterns C" author="Factory" product="Eternal Arps"
+        version="1.0.0" company="Pitch Innovations" factory="1" description=""/>
+  <InnerPresets>
+    <InnerPreset id="82078442" groupId="1" loopLength="4" notesCount="7" fOffset="0.485"
+                 evenOffset="0.14" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="49406477" groupId="1" loopLength="4" notesCount="7" fOffset="0.516"
+                 evenOffset="0.451" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="48908796" groupId="1" loopLength="4" notesCount="7" fOffset="0.516"
+                 evenOffset="0.5" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="42621586" groupId="1" loopLength="4" notesCount="7" fOffset="0.567"
+                 evenOffset="0.187" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="72629298" groupId="1" loopLength="4" notesCount="7" fOffset="0.61"
+                 evenOffset="0.173" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+  </InnerPresets>
+  <SoundPreset0 isInitPreset="0">
+    <Info name="PizzCello" author="User" product="Eternal Arps" version="1.0.0"
+          company="Pitch Innovations" factory="0" description="" dirty="0"
+          lastSelectedFile="."/>
+    <hostManager>
+      <forwardingProcessor savedPluginWindowPosX="-1" savedPluginWindowPosY="200" hostedPluginWindowLastOpenState="1"
+                           identifierString="--0" pluginFileOrIdentifier="" hostType="2"/>
+    </hostManager>
+  </SoundPreset0>
+  <sampler1 attack="0.009999999776482582" decay="0.0" sustain="1.0" release="0.4099999964237213"
+            volume="-4.0" transpose="0" preset="09 - PizzCello" usingCustomADSRPG="0"/>
+</Tree>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Tree>
+  <Info name="Synth Patterns D" author="Factory" product="Eternal Arps"
+        version="1.0.0" company="Pitch Innovations" factory="1" description=""/>
+  <InnerPresets>
+    <InnerPreset id="72731937" groupId="1" loopLength="4" notesCount="7" fOffset="0.485"
+                 evenOffset="0.858" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="16088216" groupId="1" loopLength="4" notesCount="7" fOffset="0.516"
+                 evenOffset="0.625" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="12386700" groupId="1" loopLength="4" notesCount="7" fOffset="0.485"
+                 evenOffset="0.326" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="73136043" groupId="1" loopLength="4" notesCount="7" fOffset="0.24"
+                 evenOffset="0.877" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="39334705" groupId="1" loopLength="4" notesCount="7" fOffset="0.442"
+                 evenOffset="0.15" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+  </InnerPresets>
+  <SoundPreset0 isInitPreset="0">
+    <Info name="SynthPluck" author="User" product="Eternal Arps" version="1.0.0"
+          company="Pitch Innovations" factory="0" description="" dirty="0"
+          lastSelectedFile="."/>
+    <hostManager>
+      <forwardingProcessor savedPluginWindowPosX="-1" savedPluginWindowPosY="200" hostedPluginWindowLastOpenState="1"
+                           identifierString="--0" pluginFileOrIdentifier="" hostType="2"/>
+    </hostManager>
+  </SoundPreset0>
+  <sampler1 attack="0.009999999776482582" decay="0.0" sustain="1.0" release="0.009999999776482582"
+            volume="0.0" transpose="0" preset="14 - SynthPluck" usingCustomADSRPG="0"/>
+</Tree>

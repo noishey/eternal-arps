@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="NTe0XB0ij" name="Eternal Arps - Plugin Scanner" projectType="guiapp"
+              version="0.6.0" bundleIdentifier="com.pitchinnovations.eternalarpspluginscanner"
+              companyName="Pitch Innovations" displaySplashScreen="0" reportAppUsage="0"
+              companyCopyright="Pitch Innovations" useAppConfig="0" addUsingNamespaceToJuceHeader="1"
+              jucerFormatVersion="1" defines="JUCE_MODAL_LOOPS_PERMITTED=1&#10;PILOGGING=1&#10;PRESET_PURPOSE_APP_NAME=&quot;Eternal\ Arps&quot;"
+              cppLanguageStandard="17" companyWebsite="www.pitchinnovations.com"
+              companyEmail="info@pitchinnovations.com">
+  <EXPORTFORMATS>
+    <XCODE_MAC targetFolder="Builds/MacOSX" rtasFolder="~/SDKs/PT_80_SDK" objCExtraSuffix="M73TRi"
+               smallIcon="r2Dsvs" bigIcon="TMehqO" sendAppleEventsPermissionNeeded="1"
+               sendAppleEventsPermissionText="This is required for some third-party plug-ins to function correctly."
+               applicationCategory="public.app-category.music" hardenedRuntime="1"
+               hardenedRuntimeOptions="com.apple.security.automation.apple-events,com.apple.security.cs.allow-unsigned-executable-memory,com.apple.security.cs.disable-library-validation"
+               xcodeValidArchs="arm64,x86_64" iosDevelopmentTeamID="4JJ4Z2793H"
+               vstLegacyFolder="../Submodules/PI-Toolbox/vst_sdk2_4_rev2">
+      <CONFIGURATIONS>
+        <CONFIGURATION name="Debug" isDebug="1" targetName="Eternal Arps - Plugin Scanner"
+                       headerPath="../../../Toolbox/SDKs/ASIO/common/&#10;../../Source/&#10;../../Source/UI/&#10;../../Source/Plugins/&#10;../../Source/Structures/"
+                       recommendedWarnings="LLVM" codeSigningIdentity="Developer ID Application"/>
+        <CONFIGURATION name="Release" isDebug="0" optimisation="3" targetName="Eternal Arps - Plugin Scanner"
+                       recommendedWarnings="LLVM" headerPath="../../../Toolbox/SDKs/ASIO/common/&#10;../../Source/&#10;../../Source/UI/&#10;../../Source/Plugins/&#10;../../Source/Structures/"
+                       codeSigningIdentity="Developer ID Application"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_gui_basics" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="juce_graphics" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="juce_data_structures" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="juce_core" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="juce_audio_processors" path="../Submodules/JUCE/modules"
+                    useGlobalPath="1"/>
+        <MODULEPATH id="juce_audio_devices" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="juce_audio_basics" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="ea_data_structures" path="../Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="pi_utilities" path="../Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../Submodules/JUCE/modules"/>
+        <MODULEPATH id="ea_common" path="../Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_events" path="../Submodules/PI-Toolbox/JUCE User Modules"/>
+      </MODULEPATHS>
+    </XCODE_MAC>
+    <VS2022 targetFolder="Builds/VisualStudio2022" smallIcon="r2Dsvs" bigIcon="TMehqO"
+            extraCompilerFlags="/w44265 /w45038 /w44062" vstLegacyFolder="../Submodules/PI-Toolbox/vst_sdk2_4_rev2">
+      <CONFIGURATIONS>
+        <CONFIGURATION name="Debug" isDebug="1" targetName="Eternal Arps - Plugin Scanner"
+                       headerPath="..\..\..\Toolbox\SDKs\ASIO\common\&#10;..\..\Source\&#10;..\..\Source\UI\&#10;..\..\Source\Plugins\&#10;..\..\Source\Structures\"
+                       debugInformationFormat="EditAndContinue" enableIncrementalLinking="1"/>
+        <CONFIGURATION name="Release" isDebug="0" targetName="Eternal Arps - Plugin Scanner"
+                       debugInformationFormat="ProgramDatabase" headerPath="..\..\..\Toolbox\SDKs\ASIO\common\&#10;..\..\Source\&#10;..\..\Source\UI\&#10;..\..\Source\Plugins\&#10;..\..\Source\Structures\"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_gui_basics" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="juce_graphics" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="juce_data_structures" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="juce_core" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="juce_audio_processors" path="../Submodules/JUCE/modules"
+                    useGlobalPath="1"/>
+        <MODULEPATH id="juce_audio_devices" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="juce_audio_basics" path="../Submodules/JUCE/modules" useGlobalPath="1"/>
+        <MODULEPATH id="ea_data_structures" path="../Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="pi_utilities" path="../Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../Submodules/JUCE/modules"/>
+        <MODULEPATH id="ea_common" path="../Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_events" path="../Submodules/PI-Toolbox/JUCE User Modules"/>
+      </MODULEPATHS>
+    </VS2022>
+  </EXPORTFORMATS>
+  <MAINGROUP id="YdWL7hi7p" name="Eternal Arps - Plugin Scanner">
+    <GROUP id="{0A53FD3B-3B34-1CC8-7012-6167C72A8F8D}" name="Resources">
+      <FILE id="TMehqO" name="iconLarge.png" compile="0" resource="1" file="Resources/iconLarge.png"/>
+      <FILE id="r2Dsvs" name="iconSmall.png" compile="0" resource="1" file="Resources/iconSmall.png"/>
+      <FILE id="Eelz8a" name="Lato.ttf" compile="0" resource="1" file="Resources/Lato.ttf"/>
+      <FILE id="cVlSsN" name="Roboto.ttf" compile="0" resource="1" file="Resources/Roboto.ttf"/>
+    </GROUP>
+    <GROUP id="{CFED5B3D-D1D8-0F3F-4D67-B2A810D057EF}" name="Source">
+      <GROUP id="{1B0AE8C6-7C9B-C022-3603-4E8631EEF8FF}" name="Structures">
+        <FILE id="Dmzldx" name="CustomKnownPluginList.cpp" compile="1" resource="0"
+              file="Source/Structures/CustomKnownPluginList.cpp"/>
+        <FILE id="zxLW2a" name="CustomKnownPluginList.h" compile="0" resource="0"
+              file="Source/Structures/CustomKnownPluginList.h"/>
+        <FILE id="pkJhw4" name="CustomPluginDescription.cpp" compile="1" resource="0"
+              file="Source/Structures/CustomPluginDescription.cpp"/>
+        <FILE id="TBUF6M" name="CustomPluginDescription.h" compile="0" resource="0"
+              file="Source/Structures/CustomPluginDescription.h"/>
+        <FILE id="MtbrJO" name="CustomPluginDirectoryScanner.cpp" compile="1"
+              resource="0" file="Source/Structures/CustomPluginDirectoryScanner.cpp"/>
+        <FILE id="we00Fl" name="CustomPluginDirectoryScanner.h" compile="0"
+              resource="0" file="Source/Structures/CustomPluginDirectoryScanner.h"/>
+      </GROUP>
+      <GROUP id="{D892BFB2-FE85-B70F-10D3-450F407E2B3D}" name="UI">
+        <FILE id="sMmoee" name="Colors.h" compile="0" resource="0" file="Source/UI/Colors.h"/>
+        <FILE id="XJEqX4" name="CustomPluginListComponent.cpp" compile="1"
+              resource="0" file="Source/UI/CustomPluginListComponent.cpp"/>
+        <FILE id="Xi7ZCO" name="CustomPluginListComponent.h" compile="0" resource="0"
+              file="Source/UI/CustomPluginListComponent.h"/>
+        <FILE id="AVGs2y" name="MainHostWindow.cpp" compile="1" resource="0"
+              file="Source/UI/MainHostWindow.cpp"/>
+        <FILE id="Ia6Vec" name="MainHostWindow.h" compile="0" resource="0"
+              file="Source/UI/MainHostWindow.h"/>
+      </GROUP>
+      <FILE id="OmIhwQ" name="HostStartup.cpp" compile="1" resource="0" file="Source/HostStartup.cpp"/>
+    </GROUP>
+  </MAINGROUP>
+  <JUCEOPTIONS JUCE_WASAPI="0" JUCE_DIRECTSOUND="0" JUCE_ALSA="0" JUCE_USE_FLAC="0"
+               JUCE_USE_OGGVORBIS="0" JUCE_USE_CDBURNER="0" JUCE_USE_CDREADER="0"
+               JUCE_USE_CAMERA="0" JUCE_PLUGINHOST_AU="1" JUCE_WEB_BROWSER="0"
+               JUCE_PLUGINHOST_VST3="1" JUCE_PLUGINHOST_LADSPA="0" JUCE_ASIO="0"
+               JUCE_PLUGINHOST_VST="1" JUCE_LOG_ASSERTIONS="1" JUCE_USE_ANDROID_OBOE="0"
+               JUCE_DSP_ENABLE_SNAP_TO_ZERO="0"/>
+  <MODULES>
+    <MODULE id="ea_common" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_basics" showAllCode="1" useGlobalPath="0"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useGlobalPath="0"/>
+    <MODULE id="juce_core" showAllCode="1" useGlobalPath="0"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useGlobalPath="0"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_graphics" showAllCode="1" useGlobalPath="0"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useGlobalPath="0"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="pi_utilities" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+  </MODULES>
+  <LIVE_SETTINGS>
+    <OSX/>
+  </LIVE_SETTINGS>
+</JUCERPROJECT>

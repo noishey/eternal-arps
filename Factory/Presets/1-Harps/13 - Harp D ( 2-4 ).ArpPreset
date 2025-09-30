@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Tree>
+  <Info name="Harp D ( 2-4 )" author="Factory" product="Eternal Arps"
+        version="1.0.0" company="Pitch Innovations" factory="1" description=""/>
+  <InnerPresets>
+    <InnerPreset id="43543645" groupId="1" loopLength="4" notesCount="7" fOffset="0.558"
+                 evenOffset="0.126" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="43543645" groupId="1" loopLength="4" notesCount="7" fOffset="0.61"
+                 evenOffset="0.077" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+  </InnerPresets>
+  <SoundPreset0 isInitPreset="0">
+    <Info name="ConcertHarp" author="Factory" product="Eternal Arps" version="1.0.0"
+          company="Pitch Innovations" factory="1" description="" dirty="0"
+          lastSelectedFile="."/>
+    <hostManager>
+      <forwardingProcessor savedPluginWindowPosX="-1" savedPluginWindowPosY="200" hostedPluginWindowLastOpenState="1"
+                           identifierString="--0" pluginFileOrIdentifier="" hostType="2"/>
+    </hostManager>
+  </SoundPreset0>
+  <sampler1 attack="0.009999999776482582" decay="0.003199999919161201" sustain="0.8199999928474426"
+            release="1.080000042915344" volume="0.0" transpose="0" preset="01 - ConcertHarp"
+            usingCustomADSRPG="0"/>
+</Tree>

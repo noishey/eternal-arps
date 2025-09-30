@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Tree>
+  <Info name="Santoor ( 9-8 )" author="Factory" product="Eternal Arps"
+        version="1.0.0" company="Pitch Innovations" factory="1" description=""/>
+  <InnerPresets>
+    <InnerPreset id="60296257" groupId="5" loopLength="4" notesCount="7" fOffset="0.389"
+                 evenOffset="0" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="62445260" groupId="5" loopLength="4" notesCount="7" fOffset="0.585"
+                 evenOffset="0" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="15007935" groupId="5" loopLength="4" notesCount="7" fOffset="0.458"
+                 evenOffset="0.082" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="62445260" groupId="5" loopLength="4" notesCount="7" fOffset="0.585"
+                 evenOffset="0" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+    <InnerPreset id="60296257" groupId="5" loopLength="4" notesCount="7" fOffset="0.389"
+                 evenOffset="0" globalOffset="0" xName="fOffset" yName="evenOffset"
+                 triggers="11111111" mutes="1111111" intervals=""/>
+  </InnerPresets>
+    <SoundPreset0 isInitPreset="0">
+    <Info name="Santoor" author="Factory" product="Eternal Arps" version="1.0.0"
+          company="Pitch Innovations" factory="1" description="" dirty="0"
+          lastSelectedFile="."/>
+    <hostManager>
+      <forwardingProcessor savedPluginWindowPosX="-1" savedPluginWindowPosY="200" hostedPluginWindowLastOpenState="1"
+                           identifierString="--0" pluginFileOrIdentifier="" hostType="2"/>
+    </hostManager>
+  </SoundPreset0>
+  <sampler1 attack="0.009999999776482582" decay="0.09000000357627869" sustain="1.0"
+            release="2.0" volume="0.0" transpose="0" preset="02 - Santoor"
+            usingCustomADSRPG="0"/>
+</Tree>

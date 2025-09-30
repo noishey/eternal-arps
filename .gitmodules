@@ -1,0 +1,6 @@
+[submodule "Submodules/PI-Toolbox"]
+	path = Submodules/PI-Toolbox
+	url = https://pitchinnovations2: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@github.com/Pitch-Innovations/PI-Toolbox
+[submodule "Submodules/JUCE"]
+	path = Submodules/JUCE
+	url = https://github.com/juce-framework/JUCE.git

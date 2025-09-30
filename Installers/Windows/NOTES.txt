@@ -1,0 +1,13 @@
+SIGN STANDALONE
+===============
+D:\C\Program Files (x86)\Windows Kits\10\bin\10.0.19041.0\x64\signtool.exe sign /tr http://timestamp.digicert.com /td sha256 /fd sha256 /f "E:\H suganthanbaskaran\Pitch Innovations\Development\Assets\PitchInnovations.pfx" /p Pitchinn99# "E:\Win Lib\Development\Private\JUCE\Pitch Innovations\Projucer - Fluid Chords\Builds\VisualStudio2022\x64\Release\Standalone Plugin\Fluid Chords.exe"
+
+
+SIGN VST3
+=========
+D:\C\Program Files (x86)\Windows Kits\10\bin\10.0.19041.0\x64\signtool.exe sign /tr http://timestamp.digicert.com /td sha256 /fd sha256 /f "E:\H suganthanbaskaran\Pitch Innovations\Development\Assets\PitchInnovations.pfx" /p Pitchinn99# "E:\Win Lib\Development\Private\JUCE\Pitch Innovations\Projucer - Fluid Chords\Builds\VisualStudio2022\x64\Release\VST3\Fluid Chords.vst3"
+
+
+SIGN VST2
+=========
+D:\C\Program Files (x86)\Windows Kits\10\bin\10.0.19041.0\x64\signtool.exe sign /tr http://timestamp.digicert.com /td sha256 /fd sha256 /f "E:\H suganthanbaskaran\Pitch Innovations\Development\Assets\PitchInnovations.pfx" /p Pitchinn99# "E:\Win Lib\Development\Private\JUCE\Pitch Innovations\Projucer - Fluid Chords\Builds\VisualStudio2022\x64\Release\VST\Fluid Chords.dll"

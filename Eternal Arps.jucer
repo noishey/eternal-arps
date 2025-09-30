@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="KM9Uxl" projectType="audioplug" useAppConfig="0" addUsingNamespaceToJuceHeader="0"
+              jucerFormatVersion="1" companyName="Pitch Innovations" companyWebsite="www.pitchinnovations.com"
+              companyEmail="info@pitchinnovations.com" pluginCharacteristicsValue="pluginIsSynth,pluginProducesMidiOut,pluginWantsMidiIn"
+              companyCopyright="Pitch Innovations" pluginManufacturerCode="PIiN"
+              pluginCode="EArP" defines="JUCE_COREGRAPHICS_DRAW_ASYNC=1&#10;JUCE_DISABLE_CORE_GRAPHICS_FONT_SMOOTHING=1&#10;_CRT_SECURE_NO_WARNINGS=1&#10;JUCE_USE_CUSTOM_PLUGIN_STANDALONE_APP=1&#10;JUCE_MODAL_LOOPS_PERMITTED=1&#10;PILOGGING=1&#10;LIBFV3_FLOAT=1"
+              headerPath="../../Submodules/PI-Toolbox/BMIDI2_SDK/include/&#10;../../Submodules/PI-Toolbox/ASIO/common/&#10;../../Submodules/PI-Toolbox/Access_SDK/include/"
+              pluginFormats="buildAAX,buildAU,buildStandalone,buildVST,buildVST3"
+              version="1.0.3" name="Eternal Arps">
+  <MAINGROUP id="Ye0rHw" name="Eternal Arps">
+    <GROUP id="{3E8AAC99-FBD1-83AE-5573-4F194CEF8396}" name="Resources">
+      <FILE id="hrdx0i" name="Baraphone_0.png" compile="0" resource="1" file="Resources/Baraphone_0.png"/>
+      <FILE id="RNIjkL" name="Baraphone_1.png" compile="0" resource="1" file="Resources/Baraphone_1.png"/>
+      <FILE id="nRRCt9" name="baseplate_1.png" compile="0" resource="1" file="Resources/baseplate_1.png"/>
+      <FILE id="PluazC" name="baseplate_2.png" compile="0" resource="1" file="Resources/baseplate_2.png"/>
+      <FILE id="Vs7ble" name="Celesta_0.png" compile="0" resource="1" file="Resources/Celesta_0.png"/>
+      <FILE id="hj7Lhx" name="Celesta_1.png" compile="0" resource="1" file="Resources/Celesta_1.png"/>
+      <FILE id="eYNCi9" name="common-base.png" compile="0" resource="1" file="Resources/common-base.png"/>
+      <FILE id="byvdBg" name="credits.png" compile="0" resource="1" file="Resources/credits.png"/>
+      <FILE id="FflqKv" name="Guzheng_0.png" compile="0" resource="1" file="Resources/Guzheng_0.png"/>
+      <FILE id="O2nlfO" name="Guzheng_1.png" compile="0" resource="1" file="Resources/Guzheng_1.png"/>
+      <FILE id="UfAEAM" name="HandPan_0.png" compile="0" resource="1" file="Resources/HandPan_0.png"/>
+      <FILE id="tV0kXl" name="HandPan_1.png" compile="0" resource="1" file="Resources/HandPan_1.png"/>
+      <FILE id="U9nIxC" name="Harp_0.png" compile="0" resource="1" file="Resources/Harp_0.png"/>
+      <FILE id="ZPug1b" name="Harp_1.png" compile="0" resource="1" file="Resources/Harp_1.png"/>
+      <FILE id="Uwvk1y" name="iconLarge.png" compile="0" resource="1" file="Resources/iconLarge.png"/>
+      <FILE id="sdVEMt" name="iconSmall.png" compile="0" resource="1" file="Resources/iconSmall.png"/>
+      <FILE id="cVs9Yc" name="Kalimba_0.png" compile="0" resource="1" file="Resources/Kalimba_0.png"/>
+      <FILE id="PNqQpJ" name="Kalimba_1.png" compile="0" resource="1" file="Resources/Kalimba_1.png"/>
+      <FILE id="uTndWi" name="logo.png" compile="0" resource="1" file="Resources/logo.png"/>
+      <FILE id="LABwn2" name="Marimba_0.png" compile="0" resource="1" file="Resources/Marimba_0.png"/>
+      <FILE id="FaQ9nu" name="Marimba_1.png" compile="0" resource="1" file="Resources/Marimba_1.png"/>
+      <FILE id="pYvsXL" name="ModWheelBg.png" compile="0" resource="1" file="Resources/ModWheelBg.png"/>
+      <FILE id="Srmofl" name="modwheelIcon.png" compile="0" resource="1"
+            file="Resources/modwheelIcon.png"/>
+      <FILE id="Kxpykh" name="MusicBox_0.png" compile="0" resource="1" file="Resources/MusicBox_0.png"/>
+      <FILE id="yTYIPc" name="MusicBox_1.png" compile="0" resource="1" file="Resources/MusicBox_1.png"/>
+      <FILE id="lJ1Pra" name="PanFlute_0.png" compile="0" resource="1" file="Resources/PanFlute_0.png"/>
+      <FILE id="RBE493" name="PanFlute_1.png" compile="0" resource="1" file="Resources/PanFlute_1.png"/>
+      <FILE id="dq9trv" name="PizzCello_0.png" compile="0" resource="1" file="Resources/PizzCello_0.png"/>
+      <FILE id="OjuSUh" name="PizzCello_1.png" compile="0" resource="1" file="Resources/PizzCello_1.png"/>
+      <FILE id="tFYNy2" name="Santoor_0.png" compile="0" resource="1" file="Resources/Santoor_0.png"/>
+      <FILE id="L34Fnx" name="Santoor_1.png" compile="0" resource="1" file="Resources/Santoor_1.png"/>
+      <FILE id="RXNU0z" name="Synth_0.png" compile="0" resource="1" file="Resources/Synth_0.png"/>
+      <FILE id="CfLVSW" name="Synth_1.png" compile="0" resource="1" file="Resources/Synth_1.png"/>
+      <FILE id="Z2RAUZ" name="velocityIcon.png" compile="0" resource="1"
+            file="Resources/velocityIcon.png"/>
+    </GROUP>
+    <GROUP id="{34BF7028-9A13-3DEB-AF0A-CF9E94828B13}" name="Resources">
+      <GROUP id="{9386F5EB-307C-43B4-0757-06D123DDBCBE}" name="JetBrains">
+        <FILE id="ceJ2Ve" name="JetBrainsMono-Bold.ttf" compile="0" resource="1"
+              file="Resources/Fonts/JetBrains/JetBrainsMono-Bold.ttf"/>
+        <FILE id="sSUU07" name="JetBrainsMono-Light.ttf" compile="0" resource="1"
+              file="Resources/Fonts/JetBrains/JetBrainsMono-Light.ttf"/>
+        <FILE id="e5pGEk" name="JetBrainsMono-Medium.ttf" compile="0" resource="1"
+              file="Resources/Fonts/JetBrains/JetBrainsMono-Medium.ttf"/>
+        <FILE id="sCSyeV" name="JetBrainsMono-Regular.ttf" compile="0" resource="1"
+              file="Resources/Fonts/JetBrains/JetBrainsMono-Regular.ttf"/>
+        <FILE id="IWKvDV" name="JetBrainsMono-SemiBold.ttf" compile="0" resource="1"
+              file="Resources/Fonts/JetBrains/JetBrainsMono-SemiBold.ttf"/>
+        <FILE id="UF16e9" name="JetBrainsMono-Thin.ttf" compile="0" resource="1"
+              file="Resources/Fonts/JetBrains/JetBrainsMono-Thin.ttf"/>
+      </GROUP>
+      <GROUP id="{A9408A7D-3E4B-B27A-5EBB-992BF495E3F9}" name="Satoshi">
+        <FILE id="zK2gem" name="Satoshi-Bold.ttf" compile="0" resource="1"
+              file="Resources/Fonts/Satoshi/Satoshi-Bold.ttf"/>
+        <FILE id="C7RB8R" name="Satoshi-Light.ttf" compile="0" resource="1"
+              file="Resources/Fonts/Satoshi/Satoshi-Light.ttf"/>
+        <FILE id="tljB3i" name="Satoshi-Medium.ttf" compile="0" resource="1"
+              file="Resources/Fonts/Satoshi/Satoshi-Medium.ttf"/>
+        <FILE id="VM8oUt" name="Satoshi-Regular.ttf" compile="0" resource="1"
+              file="Resources/Fonts/Satoshi/Satoshi-Regular.ttf"/>
+      </GROUP>
+      <FILE id="AUkjYo" name="Lato-Regular.ttf" compile="0" resource="1"
+            file="Resources/Fonts/Lato-Regular.ttf"/>
+      <FILE id="AHLHOw" name="NotoSans-Regular.ttf" compile="0" resource="1"
+            file="Resources/Fonts/NotoSans-Regular.ttf"/>
+      <FILE id="vgt6Wm" name="Roboto-Bold.ttf" compile="0" resource="1" file="Resources/Fonts/Roboto-Bold.ttf"/>
+      <FILE id="squWUI" name="Roboto-Medium.ttf" compile="0" resource="1"
+            file="Resources/Fonts/Roboto-Medium.ttf"/>
+      <FILE id="ZUHi7x" name="Roboto-Regular.ttf" compile="0" resource="1"
+            file="Resources/Fonts/Roboto-Regular.ttf"/>
+      <FILE id="E9wLER" name="RobotoMono-Light.ttf" compile="0" resource="1"
+            file="Resources/Fonts/RobotoMono-Light.ttf"/>
+    </GROUP>
+    <GROUP id="{F4B4D1FE-6140-421E-276F-B0529B7E2D77}" name="Source">
+      <GROUP id="{F0A5ECF5-6360-D0EE-F79A-90F8E07C2648}" name="ArpComps">
+        <FILE id="rOyoq2" name="ArpPreset.h" compile="0" resource="0" file="Source/ArpComps/ArpPreset.h"/>
+        <FILE id="K4tUdj" name="ArpTriggers.h" compile="0" resource="0" file="Source/ArpComps/ArpTriggers.h"/>
+        <FILE id="bILnuD" name="ControlButtons.h" compile="0" resource="0"
+              file="Source/ArpComps/ControlButtons.h"/>
+        <FILE id="hqwEhz" name="Drop.h" compile="0" resource="0" file="Source/ArpComps/Drop.h"/>
+        <FILE id="Zaspu7" name="NoteInput.h" compile="0" resource="0" file="Source/ArpComps/NoteInput.h"/>
+        <FILE id="p8P031" name="SubWindowChooser.h" compile="0" resource="0"
+              file="Source/ArpComps/SubWindowChooser.h"/>
+        <FILE id="ePzKNk" name="Trigger.h" compile="0" resource="0" file="Source/ArpComps/Trigger.h"/>
+        <GROUP id="{DD22286A-6FAD-017D-70AC-1137A13779F9}" name="Utilities">
+          <FILE id="kFJSxe" name="SoundOctaveStepper.h" compile="0" resource="0"
+                file="Source/ArpComps/Utilities/SoundOctaveStepper.h"/>
+        </GROUP>
+        <FILE id="i4iqAO" name="Visualizer.cpp" compile="1" resource="0" file="Source/ArpComps/Visualizer.cpp"/>
+        <FILE id="nEiyAY" name="Visualizer.h" compile="0" resource="0" file="Source/ArpComps/Visualizer.h"/>
+        <FILE id="MHhOLm" name="XYPad.h" compile="0" resource="0" file="Source/ArpComps/XYPad.h"/>
+        <FILE id="M4eNQb" name="XYPadHelperButtons.h" compile="0" resource="0"
+              file="Source/ArpComps/XYPadHelperButtons.h"/>
+      </GROUP>
+      <GROUP id="{A94B385C-DDBB-6BD7-4E93-EB961C3EDDE0}" name="GUI">
+        <GROUP id="{EC35B42B-7FD7-BDD6-85F2-56E1EA5F5F60}" name="Backgrounds">
+          <FILE id="qiQAs1" name="Colors.h" compile="0" resource="0" file="Source/GUI/Backgrounds/Colors.h"/>
+          <FILE id="Ol3HMC" name="PluginLnF.cpp" compile="1" resource="0" file="Source/GUI/Backgrounds/PluginLnF.cpp"/>
+          <FILE id="dEotSM" name="PluginLnF.h" compile="0" resource="0" file="Source/GUI/Backgrounds/PluginLnF.h"/>
+        </GROUP>
+        <GROUP id="{9C5FB34C-9C2C-580F-E2E6-F62FCFC8BA5E}" name="Components">
+          <FILE id="UWSilw" name="ArpSettings.cpp" compile="1" resource="0" file="Source/GUI/Components/ArpSettings.cpp"/>
+          <FILE id="sAtxbT" name="ArpSettings.h" compile="0" resource="0" file="Source/GUI/Components/ArpSettings.h"/>
+          <FILE id="K5N1G7" name="CustomTooltip.h" compile="0" resource="0" file="Source/GUI/Components/CustomTooltip.h"/>
+          <FILE id="qJkTvz" name="Dice.h" compile="0" resource="0" file="Source/GUI/Components/Dice.h"/>
+          <FILE id="UgZCCv" name="DropVisualizer.h" compile="0" resource="0"
+                file="Source/GUI/Components/DropVisualizer.h"/>
+          <FILE id="dKpkwX" name="FavTab.h" compile="0" resource="0" file="Source/GUI/Components/FavTab.h"/>
+          <FILE id="oHskdj" name="FavWindowUtils.h" compile="0" resource="0"
+                file="Source/GUI/Components/FavWindowUtils.h"/>
+          <FILE id="LSaXs2" name="InputsModeSelector.h" compile="0" resource="0"
+                file="Source/GUI/Components/InputsModeSelector.h"/>
+          <FILE id="kJSMzO" name="LiveInputsCard.h" compile="0" resource="0"
+                file="Source/GUI/Components/LiveInputsCard.h"/>
+          <FILE id="huXsSf" name="MultiNoteInputsTab.h" compile="0" resource="0"
+                file="Source/GUI/Components/MultiNoteInputsTab.h"/>
+          <FILE id="Q6hPds" name="NoteOutputSettings.cpp" compile="1" resource="0"
+                file="Source/GUI/Components/NoteOutputSettings.cpp"/>
+          <FILE id="RE6hI6" name="NoteOutputSettings.h" compile="0" resource="0"
+                file="Source/GUI/Components/NoteOutputSettings.h"/>
+          <FILE id="mQ1evq" name="OutputFilterKeyboard.h" compile="0" resource="0"
+                file="Source/GUI/Components/OutputFilterKeyboard.h"/>
+          <FILE id="kCpJGf" name="PlayModeSwitch.h" compile="0" resource="0"
+                file="Source/GUI/Components/PlayModeSwitch.h"/>
+          <FILE id="z820c0" name="PresetMaker.h" compile="0" resource="0" file="Source/GUI/Components/PresetMaker.h"/>
+          <FILE id="EnCXA9" name="ScatterSlider.h" compile="0" resource="0" file="Source/GUI/Components/ScatterSlider.h"/>
+          <FILE id="wRJO0x" name="SingleInputsCard.h" compile="0" resource="0"
+                file="Source/GUI/Components/SingleInputsCard.h"/>
+          <FILE id="KPCVB3" name="UndoRedoButton.cpp" compile="1" resource="0"
+                file="Source/GUI/Components/UndoRedoButton.cpp"/>
+          <FILE id="xBz2EN" name="UndoRedoButton.h" compile="0" resource="0"
+                file="Source/GUI/Components/UndoRedoButton.h"/>
+          <FILE id="dDbmKc" name="VariationSlider.h" compile="0" resource="0"
+                file="Source/GUI/Components/VariationSlider.h"/>
+        </GROUP>
+        <GROUP id="{77331E34-196C-FE99-1177-E305DBE4D1FA}" name="WindowComponents">
+          <FILE id="jaguVv" name="ADSREnvelope.h" compile="0" resource="0" file="Source/GUI/WindowComponents/ADSREnvelope.h"/>
+          <FILE id="T8JYlB" name="ArpsHeader.h" compile="0" resource="0" file="Source/GUI/WindowComponents/ArpsHeader.h"/>
+          <FILE id="CRW2kb" name="ArpsWindow.cpp" compile="1" resource="0" file="Source/GUI/WindowComponents/ArpsWindow.cpp"/>
+          <FILE id="UAchke" name="ArpsWindow.h" compile="0" resource="0" file="Source/GUI/WindowComponents/ArpsWindow.h"/>
+          <FILE id="SCyAYu" name="BypassButton.h" compile="0" resource="0" file="Source/GUI/WindowComponents/BypassButton.h"/>
+          <FILE id="iAVxPd" name="ComboPresetSel.h" compile="0" resource="0"
+                file="Source/GUI/WindowComponents/ComboPresetSel.h"/>
+          <FILE id="SeUxrH" name="CreditsWindow.cpp" compile="1" resource="0"
+                file="Source/GUI/WindowComponents/CreditsWindow.cpp"/>
+          <FILE id="IV7UJp" name="CreditsWindow.h" compile="0" resource="0" file="Source/GUI/WindowComponents/CreditsWindow.h"/>
+          <FILE id="TqVRL6" name="CustomMidiKbd.h" compile="0" resource="0" file="Source/GUI/WindowComponents/CustomMidiKbd.h"/>
+          <FILE id="zy1IEn" name="FavouritesWindow.cpp" compile="1" resource="0"
+                file="Source/GUI/WindowComponents/FavouritesWindow.cpp"/>
+          <FILE id="yVsYWY" name="FavouritesWindow.h" compile="0" resource="0"
+                file="Source/GUI/WindowComponents/FavouritesWindow.h"/>
+          <FILE id="ugBXJq" name="Footer.h" compile="0" resource="0" file="Source/GUI/WindowComponents/Footer.h"/>
+          <GROUP id="{C05F1B7F-1B62-94A2-7C05-998A64105AD1}" name="HostedPluginWindow">
+            <FILE id="CL8fgR" name="HostedPluginWindow.cpp" compile="1" resource="0"
+                  file="Source/GUI/WindowComponents/HostedPluginWindow/HostedPluginWindow.cpp"/>
+            <FILE id="MqmPhy" name="HostedPluginWindow.h" compile="0" resource="0"
+                  file="Source/GUI/WindowComponents/HostedPluginWindow/HostedPluginWindow.h"/>
+            <FILE id="jQrSND" name="LinkParametersComp.h" compile="0" resource="0"
+                  file="Source/GUI/WindowComponents/HostedPluginWindow/LinkParametersComp.h"/>
+          </GROUP>
+          <FILE id="ieZABn" name="LoadingScreen.h" compile="0" resource="0" file="Source/GUI/WindowComponents/LoadingScreen.h"/>
+          <FILE id="uZUbog" name="MainWindow.cpp" compile="1" resource="0" file="Source/GUI/WindowComponents/MainWindow.cpp"/>
+          <FILE id="ZLCeqV" name="MainWindow.h" compile="0" resource="0" file="Source/GUI/WindowComponents/MainWindow.h"/>
+          <FILE id="HMfbLp" name="MidiLearn.h" compile="0" resource="0" file="Source/GUI/WindowComponents/MidiLearn.h"/>
+          <FILE id="N7ONA6" name="MIDIRecButton.cpp" compile="1" resource="0"
+                file="Source/GUI/WindowComponents/MIDIRecButton.cpp"/>
+          <FILE id="Q06mDq" name="MIDIRecButton.h" compile="0" resource="0" file="Source/GUI/WindowComponents/MIDIRecButton.h"/>
+          <FILE id="z28K50" name="ModWheel.h" compile="0" resource="0" file="Source/GUI/WindowComponents/ModWheel.h"/>
+          <FILE id="QpC3a5" name="PluginWindow.cpp" compile="1" resource="0"
+                file="Source/GUI/WindowComponents/PluginWindow.cpp"/>
+          <FILE id="k8igr3" name="PluginWindow.h" compile="0" resource="0" file="Source/GUI/WindowComponents/PluginWindow.h"/>
+          <FILE id="bkNzZM" name="PoCWindow.cpp" compile="1" resource="0" file="Source/GUI/WindowComponents/PoCWindow.cpp"/>
+          <FILE id="qVg1OL" name="PoCWindow.h" compile="0" resource="0" file="Source/GUI/WindowComponents/PoCWindow.h"/>
+          <FILE id="iOwyxP" name="ReverbSlider.h" compile="0" resource="0" file="Source/GUI/WindowComponents/ReverbSlider.h"/>
+          <FILE id="bQVe4A" name="ReverbToggle.h" compile="0" resource="0" file="Source/GUI/WindowComponents/ReverbToggle.h"/>
+          <FILE id="qxfCK2" name="ReverbUI.h" compile="0" resource="0" file="Source/GUI/WindowComponents/ReverbUI.h"/>
+          <FILE id="RuBGYY" name="SamplerSlider.h" compile="0" resource="0" file="Source/GUI/WindowComponents/SamplerSlider.h"/>
+          <FILE id="BKsABe" name="SamplerUI.h" compile="0" resource="0" file="Source/GUI/WindowComponents/SamplerUI.h"/>
+          <FILE id="NgYP9H" name="SettingsWindow.cpp" compile="1" resource="0"
+                file="Source/GUI/WindowComponents/SettingsWindow.cpp"/>
+          <FILE id="Oqt47T" name="SettingsWindow.h" compile="0" resource="0"
+                file="Source/GUI/WindowComponents/SettingsWindow.h"/>
+          <FILE id="chV5Fv" name="SettingsWindowUtils.h" compile="0" resource="0"
+                file="Source/GUI/WindowComponents/SettingsWindowUtils.h"/>
+          <FILE id="OtVaW8" name="SoundLock.h" compile="0" resource="0" file="Source/GUI/WindowComponents/SoundLock.h"/>
+          <FILE id="kAfPWD" name="SoundPresetSelComp.cpp" compile="1" resource="0"
+                file="Source/GUI/WindowComponents/SoundPresetSelComp.cpp"/>
+          <FILE id="E7bRQf" name="SoundPresetSelComp.h" compile="0" resource="0"
+                file="Source/GUI/WindowComponents/SoundPresetSelComp.h"/>
+          <FILE id="lFrxu0" name="SoundWindow.cpp" compile="1" resource="0" file="Source/GUI/WindowComponents/SoundWindow.cpp"/>
+          <FILE id="sRzgys" name="SoundWindow.h" compile="0" resource="0" file="Source/GUI/WindowComponents/SoundWindow.h"/>
+          <FILE id="vmrpVk" name="SoundWindowUtils.h" compile="0" resource="0"
+                file="Source/GUI/WindowComponents/SoundWindowUtils.h"/>
+          <GROUP id="{92D4FA25-26BF-5AC5-648A-13EA395EA125}" name="Standalone">
+            <FILE id="qky2So" name="AudioDeviceSelectorComp.cpp" compile="1" resource="0"
+                  file="Source/GUI/WindowComponents/Standalone/AudioDeviceSelectorComp.cpp"/>
+            <FILE id="Qhaic0" name="AudioDeviceSelectorComp.h" compile="0" resource="0"
+                  file="Source/GUI/WindowComponents/Standalone/AudioDeviceSelectorComp.h"/>
+            <FILE id="iSYBzQ" name="BMIDIManager.cpp" compile="1" resource="0"
+                  file="Source/GUI/WindowComponents/Standalone/BMIDIManager.cpp"/>
+            <FILE id="sPb9Ys" name="BMIDIManager.h" compile="0" resource="0" file="Source/GUI/WindowComponents/Standalone/BMIDIManager.h"/>
+            <FILE id="d8Urkz" name="CustomAudioProcessorPlayer.cpp" compile="1"
+                  resource="0" file="Source/GUI/WindowComponents/Standalone/CustomAudioProcessorPlayer.cpp"/>
+            <FILE id="q4dDoc" name="CustomAudioProcessorPlayer.h" compile="0" resource="0"
+                  file="Source/GUI/WindowComponents/Standalone/CustomAudioProcessorPlayer.h"/>
+            <FILE id="SoRkEx" name="StandaloneFilterApp.cpp" compile="1" resource="0"
+                  file="Source/GUI/WindowComponents/Standalone/StandaloneFilterApp.cpp"/>
+            <FILE id="dDNVEm" name="StandaloneFilterWindow.h" compile="0" resource="0"
+                  file="Source/GUI/WindowComponents/Standalone/StandaloneFilterWindow.h"/>
+            <FILE id="WNLM9B" name="VirtualMIDIPortManager.cpp" compile="1" resource="0"
+                  file="Source/GUI/WindowComponents/Standalone/VirtualMIDIPortManager.cpp"/>
+            <FILE id="yN8Tsl" name="VirtualMIDIPortManager.h" compile="0" resource="0"
+                  file="Source/GUI/WindowComponents/Standalone/VirtualMIDIPortManager.h"/>
+          </GROUP>
+          <FILE id="j48IgK" name="Stepper.cpp" compile="1" resource="0" file="Source/GUI/WindowComponents/Stepper.cpp"/>
+          <FILE id="v6czF4" name="Stepper.h" compile="0" resource="0" file="Source/GUI/WindowComponents/Stepper.h"/>
+          <FILE id="FrCqiU" name="VelCurveSelection.h" compile="0" resource="0"
+                file="Source/GUI/WindowComponents/VelCurveSelection.h"/>
+        </GROUP>
+      </GROUP>
+      <GROUP id="{E3DA76BA-0110-F977-7562-95EA91120323}" name="Hosting">
+        <FILE id="Omh70y" name="CustomKnownPluginList.cpp" compile="1" resource="0"
+              file="Source/Hosting/CustomKnownPluginList.cpp"/>
+        <FILE id="weHsVH" name="CustomKnownPluginList.h" compile="0" resource="0"
+              file="Source/Hosting/CustomKnownPluginList.h"/>
+        <FILE id="BSLZCE" name="CustomPluginDescription.cpp" compile="1" resource="0"
+              file="Source/Hosting/CustomPluginDescription.cpp"/>
+        <FILE id="Ec7Usi" name="CustomPluginDescription.h" compile="0" resource="0"
+              file="Source/Hosting/CustomPluginDescription.h"/>
+        <FILE id="yZE8Gy" name="DAWType.h" compile="0" resource="0" file="Source/Hosting/DAWType.h"/>
+        <FILE id="ErZQ04" name="ForwardingProcessors.h" compile="0" resource="0"
+              file="Source/Hosting/ForwardingProcessors.h"/>
+      </GROUP>
+      <GROUP id="{BE5F39DA-638F-CD2E-9CAD-653BE73FDE9E}" name="Preset">
+        <FILE id="okwQEs" name="ComboPreset.h" compile="0" resource="0" file="Source/Preset/ComboPreset.h"/>
+        <FILE id="GfF5My" name="EAPresetTree.cpp" compile="1" resource="0"
+              file="Source/Preset/EAPresetTree.cpp"/>
+        <FILE id="EsWsUh" name="EAPresetTree.h" compile="0" resource="0" file="Source/Preset/EAPresetTree.h"/>
+        <FILE id="aJ0ZvU" name="EternalArpsPreset.cpp" compile="1" resource="0"
+              file="Source/Preset/EternalArpsPreset.cpp"/>
+        <FILE id="YCbZib" name="EternalArpsPreset.h" compile="0" resource="0"
+              file="Source/Preset/EternalArpsPreset.h"/>
+        <FILE id="y4G011" name="PluginPresetSelComp.cpp" compile="1" resource="0"
+              file="Source/Preset/PluginPresetSelComp.cpp"/>
+        <FILE id="zV1VTu" name="PluginPresetSelComp.h" compile="0" resource="0"
+              file="Source/Preset/PluginPresetSelComp.h"/>
+        <FILE id="ohK9fw" name="PresetMenu.cpp" compile="1" resource="0" file="Source/Preset/PresetMenu.cpp"/>
+        <FILE id="SpWl6w" name="PresetMenu.h" compile="0" resource="0" file="Source/Preset/PresetMenu.h"/>
+        <FILE id="BxiIUV" name="SoundPreset.cpp" compile="1" resource="0" file="Source/Preset/SoundPreset.cpp"/>
+        <FILE id="P8bV5V" name="SoundPreset.h" compile="0" resource="0" file="Source/Preset/SoundPreset.h"/>
+        <FILE id="vw0g4k" name="SoundPresetBackendManager.cpp" compile="1"
+              resource="0" file="Source/Preset/SoundPresetBackendManager.cpp"/>
+        <FILE id="CWykiI" name="SoundPresetBackendManager.h" compile="0" resource="0"
+              file="Source/Preset/SoundPresetBackendManager.h"/>
+        <FILE id="VabOBG" name="SoundPresetTree.cpp" compile="1" resource="0"
+              file="Source/Preset/SoundPresetTree.cpp"/>
+        <FILE id="qVuvCA" name="SoundPresetTree.h" compile="0" resource="0"
+              file="Source/Preset/SoundPresetTree.h"/>
+      </GROUP>
+      <GROUP id="{2E15256D-71E9-63C2-C2EC-AF591DB1B9FD}" name="Processor">
+        <GROUP id="{9E3EB8BC-4F3D-2362-F495-CB2A3B38E5C3}" name="SubProcessors">
+          <FILE id="f9g4hl" name="HostManager.cpp" compile="1" resource="0" file="Source/Processor/SubProcessors/HostManager.cpp"/>
+          <FILE id="rpgi0g" name="HostManager.h" compile="0" resource="0" file="Source/Processor/SubProcessors/HostManager.h"/>
+          <FILE id="AffS9K" name="MultiMidiBuffer.h" compile="0" resource="0"
+                file="Source/Processor/SubProcessors/MultiMidiBuffer.h"/>
+          <FILE id="vsnFTT" name="Sampler.h" compile="0" resource="0" file="Source/Processor/SubProcessors/Sampler.h"/>
+        </GROUP>
+      </GROUP>
+      <GROUP id="{01023DEF-6CA7-5D81-112D-344CA6A409B4}" name="Shared">
+        <FILE id="zme3qz" name="AnimatedToggleButton.cpp" compile="1" resource="0"
+              file="Source/Shared/AnimatedToggleButton.cpp"/>
+        <FILE id="eD7bQm" name="AnimatedToggleButton.h" compile="0" resource="0"
+              file="Source/Shared/AnimatedToggleButton.h"/>
+        <FILE id="ll7AYA" name="CommonGUIState.cpp" compile="1" resource="0"
+              file="Source/Shared/CommonGUIState.cpp"/>
+        <FILE id="ys8u93" name="CommonGUIState.h" compile="0" resource="0"
+              file="Source/Shared/CommonGUIState.h"/>
+        <FILE id="xopFpj" name="CommonProcessorState.cpp" compile="1" resource="0"
+              file="Source/Shared/CommonProcessorState.cpp"/>
+        <FILE id="Wbl3o4" name="CommonProcessorState.h" compile="0" resource="0"
+              file="Source/Shared/CommonProcessorState.h"/>
+        <FILE id="Lqwop3" name="ForwardingParameter.cpp" compile="1" resource="0"
+              file="Source/Shared/ForwardingParameter.cpp"/>
+        <FILE id="rQ5VtC" name="ForwardingParameter.h" compile="0" resource="0"
+              file="Source/Shared/ForwardingParameter.h"/>
+        <FILE id="BCsy2x" name="FromGUIToProcessor.cpp" compile="1" resource="0"
+              file="Source/Shared/FromGUIToProcessor.cpp"/>
+        <FILE id="PMt7qM" name="FromGUIToProcessor.h" compile="0" resource="0"
+              file="Source/Shared/FromGUIToProcessor.h"/>
+        <FILE id="lKumWY" name="History.h" compile="0" resource="0" file="Source/Shared/History.h"/>
+        <FILE id="XgPIzt" name="Parameters.cpp" compile="1" resource="0" file="Source/Shared/Parameters.cpp"/>
+        <FILE id="IdU6yz" name="Parameters.h" compile="0" resource="0" file="Source/Shared/Parameters.h"/>
+        <FILE id="PkJEiX" name="PluginFonts.cpp" compile="1" resource="0" file="Source/Shared/PluginFonts.cpp"/>
+        <FILE id="wIwuai" name="PluginFonts.h" compile="0" resource="0" file="Source/Shared/PluginFonts.h"/>
+        <FILE id="OWQbJZ" name="PluginScannerThread.h" compile="0" resource="0"
+              file="Source/Shared/PluginScannerThread.h"/>
+        <FILE id="miZBA5" name="PreeTreeElement.h" compile="0" resource="0"
+              file="Source/Shared/PreeTreeElement.h"/>
+        <FILE id="zAqSHI" name="RadioButton.cpp" compile="1" resource="0" file="Source/Shared/RadioButton.cpp"/>
+        <FILE id="FVDWVl" name="RadioButton.h" compile="0" resource="0" file="Source/Shared/RadioButton.h"/>
+        <FILE id="nnSjF1" name="State.cpp" compile="1" resource="0" file="Source/Shared/State.cpp"/>
+        <FILE id="qPoyCX" name="State.h" compile="0" resource="0" file="Source/Shared/State.h"/>
+        <FILE id="VkOFFd" name="VecSerializer.h" compile="0" resource="0" file="Source/Shared/VecSerializer.h"/>
+      </GROUP>
+      <GROUP id="{26FDC6E7-443D-CB35-3572-4D47BCACB508}" name="Typical">
+        <FILE id="LwIQ0r" name="TypicalProcessor.cpp" compile="1" resource="0"
+              file="Source/Typical/TypicalProcessor.cpp"/>
+        <FILE id="wweXvN" name="TypicalProcessor.h" compile="0" resource="0"
+              file="Source/Typical/TypicalProcessor.h"/>
+      </GROUP>
+      <GROUP id="{952CB546-4783-C75E-80EC-F754DCEDB2AF}" name="UserManagement">
+        <GROUP id="{250E55A8-38F5-80EE-6E77-4C685AC07013}" name="Security">
+          <GROUP id="{1DFD8DAD-7178-BE29-B797-6B9AB52D9CC2}" name="base64">
+            <FILE id="L1jWtW" name="base64.cpp" compile="1" resource="0" file="Source/UserManagement/Security/base64/base64.cpp"/>
+            <FILE id="mlGrOR" name="base64.h" compile="0" resource="0" file="Source/UserManagement/Security/base64/base64.h"/>
+          </GROUP>
+          <GROUP id="{684A43A8-7339-FFB2-F02B-E4803954BD1F}" name="ed25519">
+            <FILE id="e2EoCX" name="ed25519.h" compile="0" resource="0" file="Source/UserManagement/Security/ed25519/ed25519.h"/>
+            <FILE id="V0Jq6p" name="fe.c" compile="1" resource="0" file="Source/UserManagement/Security/ed25519/fe.c"/>
+            <FILE id="TFEWKg" name="fe.h" compile="0" resource="0" file="Source/UserManagement/Security/ed25519/fe.h"/>
+            <FILE id="KPlJlh" name="ge.c" compile="1" resource="0" file="Source/UserManagement/Security/ed25519/ge.c"/>
+            <FILE id="zfU6RI" name="ge.h" compile="0" resource="0" file="Source/UserManagement/Security/ed25519/ge.h"/>
+            <FILE id="uC1w48" name="precomp_data.h" compile="0" resource="0" file="Source/UserManagement/Security/ed25519/precomp_data.h"/>
+            <FILE id="bTOop0" name="sc.c" compile="1" resource="0" file="Source/UserManagement/Security/ed25519/sc.c"/>
+            <FILE id="nq1Wth" name="sc.h" compile="0" resource="0" file="Source/UserManagement/Security/ed25519/sc.h"/>
+            <FILE id="YtkVl9" name="sha512.c" compile="1" resource="0" file="Source/UserManagement/Security/ed25519/sha512.c"/>
+            <FILE id="MoQ7qf" name="sha512.h" compile="0" resource="0" file="Source/UserManagement/Security/ed25519/sha512.h"/>
+            <FILE id="W4Hcc8" name="verify.c" compile="1" resource="0" file="Source/UserManagement/Security/ed25519/verify.c"/>
+          </GROUP>
+          <FILE id="YtZ5Ie" name="AuthorizationInput.cpp" compile="1" resource="0"
+                file="Source/UserManagement/Security/AuthorizationInput.cpp"/>
+          <FILE id="YkvxaW" name="AuthorizationInput.h" compile="0" resource="0"
+                file="Source/UserManagement/Security/AuthorizationInput.h"/>
+          <FILE id="f8VRUF" name="FileManager.cpp" compile="1" resource="0" file="Source/UserManagement/Security/FileManager.cpp"/>
+          <FILE id="duoZrM" name="FileManager.h" compile="0" resource="0" file="Source/UserManagement/Security/FileManager.h"/>
+          <FILE id="W8JATM" name="KeyGen.h" compile="0" resource="0" file="Source/UserManagement/Security/KeyGen.h"/>
+          <FILE id="RPkJZw" name="NetworkAuthorization.cpp" compile="1" resource="0"
+                file="Source/UserManagement/Security/NetworkAuthorization.cpp"/>
+          <FILE id="JKjOyt" name="NetworkAuthorization.h" compile="0" resource="0"
+                file="Source/UserManagement/Security/NetworkAuthorization.h"/>
+          <FILE id="KCUj53" name="Registration.cpp" compile="1" resource="0"
+                file="Source/UserManagement/Security/Registration.cpp"/>
+          <FILE id="NnT6NX" name="Registration.h" compile="0" resource="0" file="Source/UserManagement/Security/Registration.h"/>
+        </GROUP>
+        <GROUP id="{6F43F22C-332C-1F65-EBA4-98C1D795BB25}" name="Windows">
+          <FILE id="vwRVM9" name="BeatportWindow.h" compile="0" resource="0"
+                file="Source/UserManagement/Windows/BeatportWindow.h"/>
+          <FILE id="SoRmE0" name="CheckBox.h" compile="0" resource="0" file="Source/UserManagement/Windows/CheckBox.h"/>
+          <FILE id="i0WrA8" name="CustomButton.cpp" compile="1" resource="0"
+                file="Source/UserManagement/Windows/CustomButton.cpp"/>
+          <FILE id="w5vy5e" name="CustomButton.h" compile="0" resource="0" file="Source/UserManagement/Windows/CustomButton.h"/>
+          <FILE id="U9w1RC" name="CustomTextEditorContainer.cpp" compile="1"
+                resource="0" file="Source/UserManagement/Windows/CustomTextEditorContainer.cpp"/>
+          <FILE id="u6ZC8D" name="CustomTextEditorContainer.h" compile="0" resource="0"
+                file="Source/UserManagement/Windows/CustomTextEditorContainer.h"/>
+          <FILE id="I8u4he" name="LoginWindow.cpp" compile="1" resource="0" file="Source/UserManagement/Windows/LoginWindow.cpp"/>
+          <FILE id="cSmZAA" name="LoginWindow.h" compile="0" resource="0" file="Source/UserManagement/Windows/LoginWindow.h"/>
+          <FILE id="Rs1c6s" name="LoginWindowUtilities.cpp" compile="1" resource="0"
+                file="Source/UserManagement/Windows/LoginWindowUtilities.cpp"/>
+          <FILE id="GMeJGz" name="LoginWindowUtilities.h" compile="0" resource="0"
+                file="Source/UserManagement/Windows/LoginWindowUtilities.h"/>
+          <FILE id="BolIlS" name="TrialExpiredWindow.cpp" compile="1" resource="0"
+                file="Source/UserManagement/Windows/TrialExpiredWindow.cpp"/>
+          <FILE id="lbNeaO" name="TrialExpiredWindow.h" compile="0" resource="0"
+                file="Source/UserManagement/Windows/TrialExpiredWindow.h"/>
+          <FILE id="AO4iwD" name="WindowManager.cpp" compile="1" resource="0"
+                file="Source/UserManagement/Windows/WindowManager.cpp"/>
+          <FILE id="C2naSL" name="WindowManager.h" compile="0" resource="0" file="Source/UserManagement/Windows/WindowManager.h"/>
+        </GROUP>
+      </GROUP>
+      <FILE id="jJXzl0" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="PPUSzX" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+      <FILE id="qWGDM8" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="ONEa6o" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+    </GROUP>
+    <GROUP id="{663B21D3-F61E-50C2-317A-689E10D9EB46}" name="Structures">
+      <FILE id="IeZqtO" name="RingBuffers.h" compile="0" resource="0" file="Source/Structures/RingBuffers.h"/>
+      <FILE id="DNIVlv" name="ThreadSynchronizationPrimitives.h" compile="0"
+            resource="0" file="Source/Structures/ThreadSynchronizationPrimitives.h"/>
+    </GROUP>
+    <FILE id="iFgoGt" name="EditButton.h" compile="0" resource="0" file="Source/EditButton.h"/>
+  </MAINGROUP>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0"
+               JUCE_PLUGINHOST_VST="1" JUCE_PLUGINHOST_VST3="1" JUCE_PLUGINHOST_AU="1"/>
+  <EXPORTFORMATS>
+    <VS2022 targetFolder="Builds/VisualStudio2022" vstLegacyFolder="Submodules/PI-Toolbox/vst_sdk2_4_rev2"
+            externalLibraries="Access_msvc_md_x64.lib" smallIcon="sdVEMt"
+            bigIcon="Uwvk1y" aaxFolder="Submodules/PI-Toolbox/aax-sdk-2-7-0">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="Eternal Arps" libraryPath="../../Submodules/PI-Toolbox/BMIDI2_SDK/lib/windows/x64&#10;../../Submodules/PI-Toolbox/Access_SDK/lib/win/Debug"
+                       enablePluginBinaryCopyStep="1" vstBinaryLocation="%ProgramW6432%\VSTPlugins"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="Eternal Arps" libraryPath="../../Submodules/PI-Toolbox/BMIDI2_SDK/lib/windows/x64&#10;../../Submodules/PI-Toolbox/Access_SDK/lib/win/Release"
+                       enablePluginBinaryCopyStep="0" vstBinaryLocation="C:\Program Files\Common Files\VST3"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="ea_audio_common" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_utilities" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_events" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_common" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_data_structures" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_files" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_logging" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_midi_utils" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_audio_utils" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_gui_common" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_gui_components" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_plugin_utils" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_serializable_data" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_presets" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="pi_utilities" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="pi_gui" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="juce_product_unlocking" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_cryptography" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="pi_dsp" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="juce_dsp" path="Submodules/JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2022>
+    <XCODE_MAC targetFolder="Builds/MacOSX" xcodeValidArchs="arm64,x86_64" hardenedRuntime="1"
+               hardenedRuntimeOptions="com.apple.security.cs.allow-unsigned-executable-memory,com.apple.security.cs.disable-library-validation"
+               sendAppleEventsPermissionText="This is required for some third-party plug-ins to function correctly."
+               postbuildCommand="killall -9 AudioComponentRegistrar&#10;rm ~/Library/Caches/AudioUnitCache/com.apple.audiounits.cache&#10;rm ~/Library/Preferences/com.apple.audio.InfoHelper.plist&#10;if [ -f ~/Library/Audio/Plug-Ins/Components/Groove\ Shaper.component ]; then&#10;   auval -v aumi GrSh PIiN&#10;fi"
+               iosDevelopmentTeamID="4JJ4Z2793H" smallIcon="sdVEMt" bigIcon="Uwvk1y"
+               applicationCategory="public.app-category.music" appSandbox="0"
+               keepCustomXcodeSchemes="1" vstLegacyFolder="Submodules/PI-Toolbox/vst_sdk2_4_rev2"
+               aaxFolder="Submodules/PI-Toolbox/aax-sdk-2-7-0">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" enablePluginBinaryCopyStep="1" recommendedWarnings="LLVM"
+                       codeSigningIdentity="Developer ID Application" targetName="Eternal Arps"
+                       extraLinkerFlags="-L$(SRCROOT)/../../Submodules/PI-Toolbox/Access_SDK/lib/macos/Debug&#10;-lAccess"/>
+        <CONFIGURATION isDebug="0" name="Release" enablePluginBinaryCopyStep="1" recommendedWarnings="LLVM"
+                       codeSigningIdentity="Developer ID Application" targetName="Eternal Arps"
+                       extraLinkerFlags="-L$(SRCROOT)/../../Submodules/PI-Toolbox/Access_SDK/lib/macos/Release&#10;-lAccess"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="ea_audio_common" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_utilities" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_events" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_common" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_data_structures" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_files" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_logging" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_midi_utils" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_audio_utils" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_gui_common" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_gui_components" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_plugin_utils" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_serializable_data" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="ea_presets" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="pi_utilities" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="pi_gui" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="juce_product_unlocking" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="juce_cryptography" path="Submodules/JUCE/modules"/>
+        <MODULEPATH id="pi_dsp" path="Submodules/PI-Toolbox/JUCE User Modules"/>
+        <MODULEPATH id="juce_dsp" path="Submodules/JUCE/modules"/>
+      </MODULEPATHS>
+    </XCODE_MAC>
+  </EXPORTFORMATS>
+  <MODULES>
+    <MODULE id="ea_audio_common" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_common" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_files" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_gui_common" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_gui_components" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_logging" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_midi_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_plugin_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_presets" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_serializable_data" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="ea_utilities" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_cryptography" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_product_unlocking" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="0"/>
+    <MODULE id="pi_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="pi_gui" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="pi_utilities" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+  </MODULES>
+</JUCERPROJECT>

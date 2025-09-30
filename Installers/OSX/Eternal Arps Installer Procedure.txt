@@ -1,0 +1,117 @@
+STEP 1: Wraptool AAX
+====================
+/Applications/PACEAntiPiracy/Eden/Fusion/Versions/5/bin/wraptool sign --verbose --account bc.suganth --in /Users/pitchinnovations/Documents/Pitch\ Innovations/Github/Arp/Builds/out/Products/Library/Application\ Support/Avid/Audio/Plug-Ins/Eternal\ Arps.aaxplugin --out /Users/pitchinnovations/Documents/Pitch\ Innovations/Github/Arp/Builds/out/Products/Library/Application\ Support/Avid/Audio/Plug-Ins/Eternal\ Arps.aaxplugin --wcguid 337210A0-9D07-11EF-B3A5-005056920FF7 --signid "Developer ID Application: PITCH INNOVATIONS LLP" --dsigharden --autoinstall off
+
+/Applications/PACEAntiPiracy/Eden/Fusion/Versions/5/bin/wraptool sign --verbose --account bc.suganth --in /Users/pitchinnovations/Documents/Pitch\ Innovations/Github/Arp/MFX/Builds/out/Products/Library/Application\ Support/Avid/Audio/Plug-Ins/Eternal\ Arps\ MFX.aaxplugin --out /Users/pitchinnovations/Documents/Pitch\ Innovations/Github/Arp/MFX/Builds/out/Products/Library/Application\ Support/Avid/Audio/Plug-Ins/Eternal\ Arps\ MFX.aaxplugin --wcguid 46C014E0-9D07-11EF-A8BD-005056928F3B --signid "Developer ID Application: PITCH INNOVATIONS LLP" --dsigharden --autoinstall off
+
+STEP 2: Build Installer: Open the pkg file and build installer
+=======================
+
+STEP 3: To Notarize
+===========
+xcrun notarytool submit /Users/pitchinnovations/Documents/Pitch\ Innovations/Github/Arp/Installers/OSX/Eternal\ Arps.pkg --apple-id "pitchinnovations@icloud.com" --password "bbrs-flrm-bcub-guxt" --team-id 4JJ4Z2793H --wait
+
+STEP 4: To Staple
+=========
+xcrun stapler staple /Users/pitchinnovations/Documents/Pitch\ Innovations/Github/Arp/Installers/OSX/Eternal\ Arps.pkg
+
+
+
+ X-X-X-X
+
+Export Log as json file
+=======================
+xcrun notarytool log 506a96c4-1ddd-4b7c-8619-43338864b44c --apple-id "pitchinnovations@icloud.com" --password "bbrs-flrm-bcub-guxt" --team-id 4JJ4Z2793H developer_log.json
+
+OLD:
+
+To Notarize
+===========
+xcrun notarytool submit /Users/pitchinnovations/Documents/Pitch\ Innovations/Github/Fluid-Repeater/Installers/OSX/Rhythm\ Box.pkg --apple-id "pitchinnovations@icloud.com" --password "bbrs-flrm-bcub-guxt" --team-id 4JJ4Z2793H --wait
+
+xcrun altool --notarize-app -f /Users/pitchinnovations/Documents/Repositories/PI-Fluid-Chords-Projucer/Installers/OSX/Fluid\ Chords.pkg --primary-bundle-id "com.pitchinnovationsinstaller" --username "pitchinnovations@icloud.com" --password "bbrs-flrm-bcub-guxt"
+
+To Staple
+=========
+xcrun stapler staple /Users/pitchinnovations/Documents/Pitch\ Innovations/Github/Fluid-Repeater/Installers/OSX/Rhythm\ Box.pkg
+
+NOTARY SERVICE HISTORY
+======================
+xcrun altool --notarization-history -u "pitchinnovations@icloud.com" -p "@keychain:FluidPitch"
+
+
+CHECK INFO USING UUID
+=====================
+xcrun altool --notarization-info 3d81f54f-5d1f-4a0b-9218-97f476569fa3 -u "pitchinnovations@icloud.com" -p "@keychain:FluidPitch"
+
+
+TO CHECK WHETHER A PKG IS NOTARIZED
+===================================
+spctl --assess --verbose --type install /Users/pitchinnovations/Documents/Repositories/PI-Fluid-Chords-Projucer/Installers/OSX/Fluid\ Chords.pkg
+
+
+TO CHECK WHETHER AN APP IS NOTARIZED
+====================================
+spctl --assess --verbose <path-to-app> 
+
+
+IS AN APPLICATION, DISK IMAGE or PACKAGE STAPLED?
+=================================================
+xcrun stapler validate <path-to-item>
+
+
+CODESIGN
+========
+codesign -s "$DEV_APP_ID" -v "$PLUGIN.vst" --options=runtime
+codesign -s "$DEV_APP_ID" -v "$PLUGIN.vst" --deep --strict --options=runtime
+
+************************************************************************* CODESIGN ********************************************************************
+
+APP
+===
+codesign -s "Developer ID Application: PITCH INNOVATIONS LLP" -v /Users/pitchinnovations/Documents/Repositories/PI-Fluid-Chords-Projucer/Builds/out/Products/Applications/Fluid\ Chords.app --deep --strict --options=runtime
+
+PLUGINSCANNER
+=============
+codesign -s "Developer ID Application: PITCH INNOVATIONS LLP" -v /Users/pitchinnovations/Documents/Repositories/PI-Fluid-Chords-Projucer/Plugin\ Scanner/Builds/out/Products/Applications/Fluid\ Chords\ -\ Plugin\ Scanner.app --deep --strict --options=runtime
+
+AU
+==
+codesign -s "Developer ID Application: PITCH INNOVATIONS LLP" -v /Users/pitchinnovations/Documents/Repositories/PI-Fluid-Chords-Projucer/Builds/out/Products/Users/suganthanbaskaran/Library/Audio/Plug-Ins/Components/Fluid\ Chords.component --deep --strict --options=runtime
+
+VST3
+====
+codesign -s "Developer ID Application: PITCH INNOVATIONS LLP" -v /Users/pitchinnovations/Documents/Repositories/PI-Fluid-Chords-Projucer/Builds/out/Products/Users/suganthanbaskaran/Library/Audio/Plug-Ins/VST3/Fluid\ Chords.vst3 --deep --strict --options=runtime
+
+VST
+===
+codesign -s "Developer ID Application: PITCH INNOVATIONS LLP" -v /Users/pitchinnovations/Documents/Repositories/PI-Fluid-Chords-Projucer/Builds/out/Products/Users/suganthanbaskaran/Library/Audio/Plug-Ins/VST/Fluid\ Chords.vst --deep --strict --options=runtime
+
+**********************************************************************************************************************************************************
+
+
+CHECK FOR CODESIGNED
+====================
+codesign --display --verbose <path to app>
+codesign -dvvv --entitlements :- /tmp/helloworld.dst/usr/local/bin/helloworld
+
+TO CHECK IF A BINARY HAS A SECURE TIMESTAMP
+===========================================
+codesign -dvv /path/to/binary/or/bundle
+
+
+GENERAL NOTES
+===================================================
+
+https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow/notarizing_apps_when_developing_with_xcode_12_and_earlier
+
+maybe a bit late on this, but you can kinda work around it:
+i send my friends some demo plugin im working on and i just codesign it myself first:
+sudo codesign --force --deep --sign - /PATH/TO/PLUGIN
+
+and then i make an installer for it using Packages app, and in there im inputting a post-install command to de-quarantine each plugin format file:
+sudo xattr -dr com.apple.quaratine /PATH/TO/PLUGIN
+
+sometimes depends on their version of MacOS gaekeeper will not allow them to install or open the .pkg, but they can allow it manually in the security menu of their system preferences.
+
+obviously if you're planning on actually selling the plugin its best to just join the developer program at $99 which i guess is annoying but thats how it is

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<SamplerSounds>
+  <Sound rootNote="48" rangeStart="33" rangeEnd="48" sample="C2.wav"/>
+  <Sound rootNote="48" rangeStart="33" rangeEnd="48" sample="C2B.wav"/>
+  <Sound rootNote="50" rangeStart="49" rangeEnd="50" sample="D2.wav"/>
+  <Sound rootNote="50" rangeStart="49" rangeEnd="50" sample="D2B.wav"/>
+  <Sound rootNote="52" rangeStart="51" rangeEnd="52" sample="E2.wav"/>
+  <Sound rootNote="52" rangeStart="51" rangeEnd="52" sample="E2B.wav"/>
+  <Sound rootNote="54" rangeStart="53" rangeEnd="54" sample="F#2.wav"/>
+  <Sound rootNote="54" rangeStart="53" rangeEnd="54" sample="F#2B.wav"/>
+  <Sound rootNote="56" rangeStart="55" rangeEnd="56" sample="G#2.wav"/>
+  <Sound rootNote="56" rangeStart="55" rangeEnd="56" sample="G#2B.wav"/>
+  <Sound rootNote="58" rangeStart="57" rangeEnd="58" sample="A#2.wav"/>
+  <Sound rootNote="58" rangeStart="57" rangeEnd="58" sample="A#2B.wav"/>
+  <Sound rootNote="60" rangeStart="59" rangeEnd="60" sample="C3.wav"/>
+  <Sound rootNote="60" rangeStart="59" rangeEnd="60" sample="C3B.wav"/>
+  <Sound rootNote="62" rangeStart="61" rangeEnd="62" sample="D3.wav"/>
+  <Sound rootNote="62" rangeStart="61" rangeEnd="62" sample="D3B.wav"/>
+  <Sound rootNote="64" rangeStart="63" rangeEnd="64" sample="E3.wav"/>
+  <Sound rootNote="64" rangeStart="63" rangeEnd="64" sample="E3B.wav"/>
+  <Sound rootNote="66" rangeStart="65" rangeEnd="66" sample="F#3.wav"/>
+  <Sound rootNote="66" rangeStart="65" rangeEnd="66" sample="F#3B.wav"/>
+  <Sound rootNote="68" rangeStart="67" rangeEnd="68" sample="G#3.wav"/>
+  <Sound rootNote="68" rangeStart="67" rangeEnd="68" sample="G#3B.wav"/>
+  <Sound rootNote="70" rangeStart="69" rangeEnd="70" sample="A#3.wav"/>
+  <Sound rootNote="70" rangeStart="69" rangeEnd="70" sample="A#3B.wav"/>
+  <Sound rootNote="72" rangeStart="71" rangeEnd="72" sample="C4.wav"/>
+  <Sound rootNote="72" rangeStart="71" rangeEnd="72" sample="C4B.wav"/>
+  <Sound rootNote="74" rangeStart="73" rangeEnd="74" sample="D4.wav"/>
+  <Sound rootNote="74" rangeStart="73" rangeEnd="74" sample="D4B.wav"/>
+  <Sound rootNote="76" rangeStart="75" rangeEnd="76" sample="E4.wav"/>
+  <Sound rootNote="76" rangeStart="75" rangeEnd="76" sample="E4B.wav"/>
+  <Sound rootNote="78" rangeStart="77" rangeEnd="78" sample="F#4.wav"/>
+  <Sound rootNote="78" rangeStart="77" rangeEnd="78" sample="F#4B.wav"/>
+  <Sound rootNote="80" rangeStart="79" rangeEnd="80" sample="G#4.wav"/>
+  <Sound rootNote="80" rangeStart="79" rangeEnd="80" sample="G#4B.wav"/>
+  <Sound rootNote="82" rangeStart="81" rangeEnd="82" sample="A#4.wav"/>
+  <Sound rootNote="82" rangeStart="81" rangeEnd="82" sample="A#4B.wav"/>
+  <Sound rootNote="84" rangeStart="83" rangeEnd="127" sample="C5.wav"/>
+  <Sound rootNote="84" rangeStart="83" rangeEnd="127" sample="C5B.wav"/>
+</SamplerSounds>

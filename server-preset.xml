@@ -1,0 +1,682 @@
+<xml>
+    <Tree arpEnabled="0" tempoMultiplier="1" globalTranspose="0" globalVelocity="95">
+        <Info name="27 - Swift Run" author="Factory" product="Rhythm Box" version="1.0.2" company="Pitch Innovations" factory="1"/>
+        <ServerInfo folder="Short Strings/Short Strings (4-4)" updated="1"/>
+        <fromGUI noOfBarsIdx="1" timeSigIdx="0" randomiserType="Bass" globalGate="50" globalSwing="0" dynamics="0">
+            <stepVec>
+                <stepSettings shapeValue="3" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="3" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="2" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="2" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="3" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="4" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="0"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="2" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="2" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="3" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="3" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="2" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="2" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="1" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="1" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="3" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    <velocity value="106"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="0"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+                <stepSettings shapeValue="3" delay="0.0" isRandom="0">
+                    <velocityVec>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    <velocity value="95"/>
+                    </velocityVec>
+                    <lengthVec>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    <length value="1"/>
+                    </lengthVec>
+                    <gateVec>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    <gate value="50"/>
+                    </gateVec>
+                    <tieVec>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    <tie value="0"/>
+                    </tieVec>
+                </stepSettings>
+            </stepVec>
+        </fromGUI>
+    </Tree>
+</xml>
